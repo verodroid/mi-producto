@@ -1,5 +1,5 @@
 # Incógnita — árbol de producto
-generated: 2026-12-20 13:57 · rebuilt from the files, never edited by hand
+generated: 2026-12-20 15:30 · rebuilt from the files, never edited by hand
 
 **Outcome:** not stated
 
@@ -7,6 +7,7 @@ generated: 2026-12-20 13:57 · rebuilt from the files, never edited by hand
 
 - **Oportunidad: Verificación manual de reportes en QA automotriz** · `framed` · [brief](opportunities/verificacion-manual-qa/brief.md)
   - Creencias: 0 confirmadas · 0 contradichas o debilitadas · 2 sin verificar
+  - Evidencia: 1 research secundario ([2026-12-20-1412](evidence/research/2026-12-20-1412-verificacion-manual-qa.md))
   - Soluciones: not explored
   - Tests: none
 
