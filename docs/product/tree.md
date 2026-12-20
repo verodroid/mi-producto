@@ -1,13 +1,13 @@
 # Incógnita — árbol de producto
-generated: 2026-12-20 16:35 · rebuilt from the files, never edited by hand
+generated: 2026-12-20 18:12 · rebuilt from the files, never edited by hand
 
 **Outcome:** not stated
 
 ## Oportunidades
 
 - **Oportunidad: Verificación manual de reportes en QA automotriz** · `framed` · [brief](opportunities/verificacion-manual-qa/brief.md)
-  - Creencias: 0 confirmadas · 0 contradichas o debilitadas · 2 sin verificar
-  - Evidencia: 1 research secundario ([2026-12-20-1412](evidence/research/2026-12-20-1412-verificacion-manual-qa.md)) · 1 encuesta diseñada, sin analizar ([2026-12-20-1555](evidence/surveys/2026-12-20-1555-verificacion-manual-qa.md)) · 1 guía de entrevista, sin entrevistas ([2026-12-20-1625](evidence/interview-guides/2026-12-20-1625-verificacion-manual-qa.md))
+  - Creencias: 0 confirmadas · 1 contradicha o debilitada · 2 sin verificar
+  - Evidencia: 1 research secundario ([2026-12-20-1412](evidence/research/2026-12-20-1412-verificacion-manual-qa.md)) · 1 encuesta analizada ([diseño](evidence/surveys/2026-12-20-1555-verificacion-manual-qa.md), [análisis](evidence/insights/2026-12-20-1734-verificacion-manual-qa-encuesta.md)) · 1 guía de entrevista ([2026-12-20-1625](evidence/interview-guides/2026-12-20-1625-verificacion-manual-qa.md)) con 1 pretest sintético y 12 entrevistas reales, sintetizadas ([2026-12-20-1806](evidence/insights/2026-12-20-1806-verificacion-manual-qa-entrevistas.md))
   - Soluciones: not explored
   - Tests: none
 
@@ -16,4 +16,4 @@ generated: 2026-12-20 16:35 · rebuilt from the files, never edited by hand
 - 0 funcionalidades: 0 cuelgan de una oportunidad enmarcada, 0 de una mínima, 0 de ninguna
 - 0 funcionalidades construidas sobre una creencia riesgosa que nadie testeó
 - 0 pedidos vencidos sin nada registrado sobre qué pasó
-- 0 oportunidades con evidencia detrás y sin soluciones comparadas
+- 1 oportunidad con evidencia detrás y sin soluciones comparadas
