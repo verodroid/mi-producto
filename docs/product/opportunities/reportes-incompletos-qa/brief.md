@@ -63,8 +63,8 @@ Están registradas en `docs/product/overview.md`, que es el registro único.
 
 ## Ideas candidatas (no evaluadas)
 
-- Que la app de carga no deje enviar sin audio completo o sin fotos con metadatos (pedido de Luciana y Daniela).
-- Aviso cuando la fecha de la foto no coincide con la de la visita (pedido de Daniela).
-- Historial de devoluciones en la plataforma: desde cuándo está devuelto y cuántas veces volvió.
-- Paso de chequeo de completitud para campo dentro de la plataforma, que reproduzca el proceso de Pulso.
-- Explicarle al shopper por qué se devuelve cada cosa (sugerido por Daniela).
+- Que la app de carga no deje enviar sin audio completo o sin fotos con metadatos (pedido de Luciana y Daniela). → `chosen` como A1 `validacion-en-carga` en [solutions](solutions.md)
+- Aviso cuando la fecha de la foto no coincide con la de la visita (pedido de Daniela). → `chosen`, unida a A1 `validacion-en-carga` en [solutions](solutions.md)
+- Historial de devoluciones en la plataforma: desde cuándo está devuelto y cuántas veces volvió. → `parked`, dentro de A4 `ciclo-devolucion` en [solutions](solutions.md)
+- Paso de chequeo de completitud para campo dentro de la plataforma, que reproduzca el proceso de Pulso. → `parked` como A2 `chequeo-campo-plataforma` en [solutions](solutions.md)
+- Explicarle al shopper por qué se devuelve cada cosa (sugerido por Daniela). → `chosen`, dentro de A3 `guia-chequeo-campo` en [solutions](solutions.md)
