@@ -20,6 +20,6 @@ fuentes:
 - si mueve la renovación: nadie revisó todavía por qué se fueron las agencias;
 - si la diferencia: no, nos pone a la par de Checker. Va en todos los planes, así que no trae ingresos directos.
 
-**Qué decidimos.** Primero medir con devoluciones reales: 2 semanas, con datos de tech. Pasa si al menos el 60% de las devoluciones se podía detectar al enviar. En paralelo revisamos por qué se fueron las agencias y probamos la alternativa gratis, una guía de control en campo. Solo si la medición pasa, construimos por partes en 3 a 5 meses. Si no pasa, la solución cambia o se descarta, y el lugar queda libre para otra apuesta.
+**Qué decidimos.** Primero medir con devoluciones reales: 2 semanas, con datos de tech. Pasa si al menos el 60% de las devoluciones se podía detectar al enviar. En paralelo revisamos por qué se fueron las agencias y probamos la alternativa gratis, una guía de control en campo. Solo si la medición pasa, construimos por partes en 3 a 5 meses. Si no pasa, la solución cambia o se descarta y el lugar queda para otra apuesta.
 
 **Qué pedimos.** Tu aprobación de ese orden, antes del 24 de diciembre: medir antes de construir.
