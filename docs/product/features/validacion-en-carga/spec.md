@@ -24,7 +24,7 @@ Recorrido de Natalia en semana pico. Los pasos 1 y 2 vienen de las entrevistas d
 3. Con la funcionalidad, los reportes llegan con el audio de la duración que pide el tipo de visita y con fotos que tienen fecha y hora: el shopper lo resolvió antes de enviar, cuando todavía tenía el archivo.
 4. Revisa los completos como siempre: narrativa contra puntaje y que las fotos sean plausibles.
 5. Algunos reportes llegan marcados. Si la fecha de una foto no coincide con la de la visita, ve las dos fechas al lado de la foto y decide: aprobar, devolver o anular.
-6. Si el shopper declaró que no tiene el original de una pieza, el reporte llega marcado con qué falta y con cuántas veces lo declaró ese shopper en las últimas olas. Si declaró que la visita fue más corta, ve la duración declarada al lado de la del audio. Natalia decide en el momento, sin la cadena analista → coordinador → WhatsApp → shopper.
+6. Si el shopper declaró que no tiene el original de una pieza, el reporte llega marcado con qué falta y con cuántas veces declaró ese shopper un faltante o una visita corta en las últimas olas. Si declaró que la visita fue más corta, ve la duración declarada al lado de la del audio. Natalia decide en el momento, sin la cadena analista → coordinador → WhatsApp → shopper.
 7. **Resultado** — El miércoles no está reabriendo reportes que fueron y vinieron. El Excel de devueltos casi no crece, y el cierre de la ola deja de depender de los últimos reportes que vuelven.
 
 ## Historias críticas
@@ -36,11 +36,22 @@ Criterios de aceptación:
 - [ ] Si el reporte no tiene audio, o el audio dura menos que el mínimo que la agencia definió para ese tipo de visita, la app no envía y muestra "Todavía no se envió. Está guardado en el celular. Falta: …", con cuánto dura el audio cargado y cuánto pide la visita.
 - [ ] Cada tipo de visita arranca con un mínimo de audio sugerido por la plataforma. La agencia lo puede cambiar o quitar. Si lo quita, la app solo controla que haya audio y que se pueda reproducir hasta el final (supuesto #16). *(a definir: los valores sugeridos, con agencias del segmento)*
 - [ ] El control funciona sin señal: el reporte queda guardado en el celular con el control hecho y se envía solo cuando vuelve la conexión.
-- [ ] Rubén puede volver a grabar el audio dentro de la app, o elegir uno ya grabado, sin volver a cargar el resto del reporte.
+- [ ] Para reemplazar el audio, la app muestra solo los audios del celular grabados el día de la visita, con su duración, y Rubén elige uno sin entrar a carpetas ni volver a cargar el resto del reporte. *(a confirmar con tech: leer la fecha de los audios de la grabadora, junto con la #15)*
 - [ ] Borde: si la visita fue más corta, Rubén elige "la visita duró menos" y carga cuánto duró. Si el audio dura al menos eso, el reporte se envía marcado "visita corta declarada"; si dura menos, sigue frenado. *(a confirmar: margen entre la duración declarada y la del audio)*
 - [ ] Borde: si Rubén ya no tiene el audio, puede marcar "no tengo el original" en esa pieza y enviar; el reporte se envía marcado (ver la historia de faltantes declarados).
 
 Se relaciona con: insight 3 de `docs/product/evidence/insights/2026-12-20-1806-verificacion-manual-qa-entrevistas.md` (Luciana, 31 de 140).
+
+### Fotos obligatorias completas
+Como Rubén Olivera, quiero que la app me avise antes de enviar si me falta alguna foto obligatoria, para sacarla o agregarla mientras todavía estoy a tiempo y que no me rechacen el reporte.
+
+Criterios de aceptación:
+- [ ] Si faltan fotos obligatorias por cantidad, o un espacio de foto obligatoria está vacío, la app no envía, muestra "Todavía no se envió" y dice cuántas faltan y de qué.
+- [ ] Rubén puede agregar la foto que falta desde la cámara o desde la galería sin volver a cargar el resto del reporte.
+- [ ] El control funciona sin señal, igual que el del audio.
+- [ ] Borde: si Rubén no tiene la foto, puede marcar "no tengo el original" en ese espacio y enviar; el reporte se envía marcado.
+
+Se relaciona con: la categoría "faltan fotos obligatorias" de la clave de T2, y el caso del presupuesto de Luciana, que estaba en el celular de la shopper (`docs/product/evidence/interviews/2027-01-18-luciana-paz.md`).
 
 ### Fotos con fecha y hora
 Como Rubén Olivera, quiero que la app me diga cuándo una foto no tiene fecha y por qué, para subir el original en lugar de la copia que pasó por WhatsApp.
@@ -48,7 +59,6 @@ Como Rubén Olivera, quiero que la app me diga cuándo una foto no tiene fecha y
 Criterios de aceptación:
 - [ ] Si una foto obligatoria no tiene fecha y hora en sus datos, la app no envía, muestra "Todavía no se envió" y marca cuál es la foto.
 - [ ] El mensaje explica en una línea que las fotos reenviadas por WhatsApp pierden la fecha, y ofrece elegir otra foto de la cámara o de la galería.
-- [ ] Si faltan fotos obligatorias por cantidad, la app dice cuántas faltan y de qué.
 - [ ] Una foto sacada con la cámara desde la app pasa el control sin pasos extra.
 - [ ] Borde: si Rubén no tiene el original, puede marcar "no tengo el original" en esa foto y enviar.
 
@@ -72,7 +82,7 @@ Como Natalia Ferreyra, quiero que un reporte que el shopper envió sin una pieza
 Criterios de aceptación:
 - [ ] El reporte llega a la cola con una marca "faltante declarado por el shopper" y la lista de piezas que faltan (audio, foto y cuál).
 - [ ] La marca distingue "no tengo el original" de "visita corta declarada". En la visita corta, Natalia ve la duración declarada al lado de la duración del audio.
-- [ ] Al lado de "no tengo el original", Natalia ve cuántas veces lo declaró ese shopper en las últimas 3 olas de la agencia. El shopper no ve ese conteo.
+- [ ] Al lado de cada faltante declarado, Natalia ve cuántas veces declaró ese shopper "no tengo el original" y cuántas "visita corta" en las últimas 3 olas de la agencia, por separado. El shopper no ve ese conteo.
 - [ ] Natalia puede aprobar, devolver o anular el reporte desde la misma pantalla.
 - [ ] Borde: un reporte con faltante declarado no se puede aprobar sin que quede registrado quién lo aprobó.
 
@@ -83,7 +93,7 @@ Como Rubén Olivera, quiero saber antes de la visita qué tengo que traer y, des
 
 Criterios de aceptación:
 - [ ] Al abrir la visita o el cuestionario, Rubén ve qué evidencia es obligatoria y cuánto tiene que durar el audio para esa agencia y ese tipo de visita.
-- [ ] El reporte muestra siempre uno de tres estados, en palabras: "Guardado en el celular", "Enviado" o "Falta algo".
+- [ ] El reporte muestra siempre uno de tres estados, en palabras: "Guardado en el celular", "Enviado" o "Falta algo". Mientras no se envió, también dice "Todavía no se envió", todo el tiempo y no solo en el momento del freno.
 - [ ] Recién cuando el reporte se envió, la app dice "Ya podés borrar las fotos y el audio de esta visita".
 - [ ] Si Rubén envía con un faltante declarado, la app dice "Tu reporte se envió con este faltante. La analista lo revisa; la visita no se anula sola". No dice nada sobre el pago, que decide cada agencia.
 - [ ] Borde: si Rubén trabaja para varias agencias, cada visita muestra los requisitos de su propia agencia.
@@ -106,8 +116,11 @@ Exploradas en: `docs/product/opportunities/reportes-incompletos-qa/solutions.md`
 Probado en: `docs/product/opportunities/reportes-incompletos-qa/solution-tests.md`
 - riskiest belief not tested (declared) · #13. T2 (cuántas devoluciones se podían detectar al enviar) está `ready`, con la condición previa cumplida, pero no corrió: la planilla de clasificación está vacía. La usuaria decidió escribir la spec antes del resultado (2026-12-21).
 - T2, ensayo — passed (synthetic, rehearsal) · #13. Con datos inventados dio (a) 67,1% y (b) 52,3%, cerca del umbral. No verifica la #13. Las correcciones que mostró ya están en los materiales de T2.
+- T2, segundo ensayo con la clave revisada — passed (synthetic, rehearsal) · #13. (a) 60,8% y (b) 57,7%. Con mínimo de audio, (a) da 66,5%, y sin mínimo, 43,1%. No verifica la #13.
+- T4 (usabilidad de la carga), ensayo — passed (synthetic, rehearsal) · #14. Falla 1 sesión de 5, pero con un tiempo máximo por tarea serían 2. Muestra que "volver a grabar" no sirve después de la visita y que el selector de archivos traba a los shoppers con poca experiencia digital. No verifica la #14.
 - T1 y T3 prueban A3, no esta funcionalidad. El cruce de los ensayos sintéticos ([analisis-cruzado-ensayos.md](../../opportunities/reportes-incompletos-qa/materials/analisis-cruzado-ensayos.md)) sugiere una hipótesis, sin evidencia: bloquear al enviar rinde en el audio y en la cantidad de fotos, y la guía para shoppers de A3, en las fotos sin fecha que pasaron por WhatsApp.
 - Cambios después del panel de crítica (2026-12-21): el aviso de fecha distinta ya no le muestra la fecha al shopper, se agrega "la visita duró menos" y la analista ve el conteo de faltantes declarados por shopper. No invalidan ningún resultado porque T2 no corrió. Para leer T2: una parte de las devoluciones por audio más corto que el mínimo puede ser de visitas cortas de verdad. La clave las cuenta como detectables, y en el producto saldrían como "visita corta declarada".
+- Cambios después del ensayo sintético de T4 (2026-12-21): "volver a grabar" se reemplaza por la lista de audios del día de la visita; "Todavía no se envió" se ve mientras el reporte no sale; y el conteo por shopper suma las visitas cortas declaradas. Ningún test real cubría estas partes.
 - Cambios después del segundo panel, con quien paga (2026-12-21): los mínimos de audio arrancan sugeridos por la plataforma, la hipótesis suma una guarda sobre la aceptación de visitas y la funcionalidad se incluye en todos los planes. No invalidan ningún resultado. Para leer T2: los datos históricos solo tienen los mínimos que cada agencia configuró. En las agencias sin mínimos, T2 cuenta menos audios cortos como detectables de los que detectaría el producto con mínimos sugeridos.
 - Cambio respecto del archivo de soluciones: A1 decía "no deja enviar". Esta spec agrega una salida, "no tengo el original", para que el shopper pueda enviar con el faltante declarado. No invalida ningún resultado porque T2 no corrió, pero T2 debería leerse sabiendo que el bloqueo tiene esa salida.
 
@@ -118,7 +131,7 @@ Registrados en `docs/product/overview.md`, que es el registro único.
 - [opportunity: reportes-incompletos-qa] [viability] #9: las agencias que se van o bajan de plan mencionan la evidencia faltante o perdida más que otras causas.
 - [feature: validacion-en-carga] [usability] #14: Los shoppers con poca experiencia digital y celulares de gama media, como Rubén, completan la carga con los controles sin abandonarla y sin dejar de aceptar visitas de la agencia. Se refuta si, en un test de usabilidad con 5 shoppers del segmento que incluya una carga sin señal, 2 o más no logran enviar o envían con un faltante que tenían en el celular.
 - [feature: validacion-en-carga] [feasibility] #15: La app puede leer, sin conexión y en Android de gama media, la duración del audio y la fecha de las fotos, incluidas las que se eligen desde la galería. Se refuta si el test técnico muestra que en una parte relevante de los celulares del segmento la fecha de las fotos de galería no se puede leer o no es confiable.
-- [feature: validacion-en-carga] [value] #16: los mínimos de audio sugeridos por la plataforma se ajustan a las visitas reales del segmento: las agencias los mantienen o los ajustan sin quitarlos, y las visitas cortas declaradas no superan el 10% de los reportes. Se refuta si más de la mitad de las agencias quita los mínimos sugeridos en algún tipo de visita que usa, o si las visitas cortas declaradas superan el 10% de los reportes.
+- [feature: validacion-en-carga] [value] #16: los mínimos de audio sugeridos por la plataforma se ajustan a las visitas reales del segmento: las agencias los mantienen o los ajustan sin quitarlos, y las visitas cortas declaradas no superan el 30% de los reportes. Se refuta si más de la mitad de las agencias quita los mínimos sugeridos en algún tipo de visita que usa, o si las visitas cortas declaradas superan el 30% de los reportes.
 
 ## Fuera de alcance
 - Juzgar el contenido de la foto (si es la foto correcta o de otro lugar).

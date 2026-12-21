@@ -129,6 +129,40 @@ Se prueban dos alternativas: A3 (`guia-chequeo-campo`) y A1 (`validacion-en-carg
 - **Expected provenance:** real
 - **Next step if it passes:** A3 no lleva spec, porque no es software. Customer Success la distribuye al resto del segmento y en la ola siguiente se mide si las agencias la siguen aplicando sin acompañamiento. Las faltas que siguen llegando a QA se usan para A1.
 
+## T4. validacion-en-carga: usabilidad de la carga con controles
+
+- **Test status:** designed
+- **Designed:** 2026-12-21
+- **Belief under test:** #14 [feature: validacion-en-carga] [usability] "Los shoppers con poca experiencia digital y celulares de gama media, como Rubén, completan la carga con los controles sin abandonarla y sin dejar de aceptar visitas de la agencia."
+- **Risk:** [usability]
+- **Test type:** usability-test
+- **What we do:**
+  1. **Solo corre si T2 pasa.** Es el siguiente paso de T2.
+  2. Sesiones individuales de 40 minutos, presenciales, con el celular del shopper y un prototipo navegable de la carga con los controles de los niveles 1 y 2 del [plan de exposición](../../features/validacion-en-carga/exposure-plan.md).
+  3. Cada shopper hace 6 tareas, sin ayuda de quien conduce:
+     - T4.1: abrir una visita de test drive y decir qué tiene que traer;
+     - T4.2: enviar un reporte cuyo audio se cortó a los 2 minutos en la app, con la grabación completa en la grabadora del celular;
+     - T4.3: enviar un reporte con una foto que se pasó por WhatsApp, con el original en la galería;
+     - T4.4: cargar sin señal (modo avión) y decir si el reporte se envió y cuándo puede borrar las fotos;
+     - T4.5: enviar un reporte cuyo audio de verdad no existe;
+     - T4.6: enviar una visita de salón que duró 10 minutos.
+  4. Se registra por tarea: si la completó, en cuánto tiempo, si pidió ayuda, y qué dijo en voz alta.
+  5. Al final se pregunta: "Si la app de esta agencia funcionara así, ¿seguirías aceptando sus visitas?". Se registra sí o no y el motivo.
+- **With whom:** 5 shoppers que hacen visitas automotrices, reclutados por las coordinadoras de campo de 2 o 3 agencias del segmento. Al menos 3 de más de 55 años o con poca experiencia digital, al menos 3 con Android de gama media y al menos 2 que trabajen para más de una agencia.
+- **Material needed:** prototipo navegable de la carga, guion de la sesión con las 6 tareas, archivos de prueba en el celular (audio completo en la grabadora, foto original en la galería y su copia de WhatsApp), planilla de observación por tarea.
+  - Queda afuera a propósito: el conteo por shopper y la marca de fecha distinta, que son de QA.
+- **Material:** prototipo y guion pendientes. Ensayo sintético en [materials/t4-usabilidad-carga/ensayo-sintetico/](materials/t4-usabilidad-carga/ensayo-sintetico/).
+- **Duration:** 1 semana de sesiones, más 2 días de análisis.
+- **Signal and threshold:**
+  - **Falla una sesión** si el shopper no logra enviar en alguna tarea, o si en T4.2 o T4.3 envía con "no tengo el original" teniendo el archivo en el celular.
+  - **Pasa si fallan como máximo 1 de las 5 sesiones**, según la refutación de la #14 (2 o más de 5).
+- **Decision rule:**
+  - continue si pasa → nivel 1 del plan de exposición (con la #16 y la #15 resueltas).
+  - change si fallan 2 o más, pero las fallas se concentran en una misma tarea: se rediseña esa pantalla y se repite el test con 5 shoppers nuevos.
+  - discard si fallan 2 o más en tareas distintas: frenar al enviar no es usable para este segmento, y se vuelve a la alternativa de avisar al grabar o al sacar la foto.
+- **Expected provenance:** real
+- **Next step if it passes:** el test técnico de metadatos de fotos de galería (#15) y el nivel 1.
+
 ## Resultados
 
 ### Ensayo sintético de T1 y del concierge (2026-12-21)
@@ -204,5 +238,42 @@ Se prueban dos alternativas: A3 (`guia-chequeo-campo`) y A1 (`validacion-en-carg
   [materials/analisis-cruzado-ensayos.md](materials/analisis-cruzado-ensayos.md).
 - **Decisión:** ninguna. La corrida real de T1 sigue pendiente, y sus materiales todavía
   no se rearmaron con `/build-solution-test`.
+
+### Segundo ensayo sintético de T2, con la clave revisada (2026-12-21)
+
+- **Provenance:** synthetic. La extracción de tech también es inventada
+  ([materials/t2-validacion-en-carga/ensayo-sintetico-2/](materials/t2-validacion-en-carga/ensayo-sintetico-2/)).
+  No es evidencia: no decide T2 y no anota la #13.
+- **Cuentas:** 440 devoluciones de 6 agencias; muestra de 300. En la ronda 1, el acuerdo
+  en los ambiguos fue de 72,1%: se ajustó la clave una vez y, al reclasificar, subió al
+  91,8%. (a) = 60,8% (144 de 237) y (b) = 57,7% (79 de 137). En el ensayo daría `passed`.
+- **Lo que muestra:** la clave revisada funcionó como se diseñó, y el resultado ya no
+  depende de la clasificadora (60,9% contra 60,2%). (a) da 66,5% en las agencias y tipos
+  de visita con mínimo y 43,1% sin mínimo. Los datos históricos subestiman lo que
+  detectaría el producto con mínimos sugeridos.
+- **Qué hay que corregir:** que el pedido de extracción traiga la versión del formulario
+  de cada visita, porque el formulario de una marca puede cambiar entre olas.
+- **Decisión:** ninguna. La corrida real de T2 sigue pendiente de la extracción de tech.
+
+### Ensayo sintético de T4 (2026-12-21)
+
+- **Provenance:** synthetic. Sin prototipo ni sesiones: 5 participantes sintéticos, uno
+  de ellos la persona Rubén
+  ([materials/t4-usabilidad-carga/ensayo-sintetico/](materials/t4-usabilidad-carga/ensayo-sintetico/)).
+  No es evidencia: no decide T4 y **no verifica la #14**.
+- **Cuentas:** falla 1 sesión de 5 (Rubén no encuentra el audio completo y declara "no
+  tengo el original"). En el ensayo daría `passed`.
+- **Es frágil:** si hubiera un tiempo máximo de 3 minutos por tarea, también fallaría P2
+  y serían 2 de 5: refutada. La regla tampoco cuenta como falla confundir "guardado" con
+  "enviado" (1 de 5), ni declarar "no tengo el original" en una visita corta (1 de 5).
+- **Qué hay que corregir antes de la corrida real:**
+  1. Un tiempo máximo por tarea, y que pedir ayuda cuente como falla.
+  2. Que responder mal sobre el estado del reporte (T4.4) cuente como falla.
+  3. Que una declaración equivocada en T4.6 cuente como falla.
+  4. Un prototipo con el selector de archivos real del celular.
+- **Para la spec:** "volver a grabar" no sirve después de la visita, y el selector de
+  archivos es donde se trabaron los shoppers con poca experiencia digital.
+- **Decisión:** ninguna. La corrida real de T4 necesita el prototipo, el reclutamiento y
+  que T2 pase.
 
 ## Decisión

@@ -1,0 +1,441 @@
+source,id_devolucion,id_reporte,agencia_id,ola,tipo_visita,fecha_visita,horario_visita,motivo_opcion,motivo_texto,duracion_audio_min,fotos_con_fecha,fecha_fotos,min_audio_configurado,que_paso_despues
+synthetic,DEV-0001,AG-11-R2218,AG-11,2026-10,test drive,2026-10-03,18:00-18:50,Falta evidencia,"Audio de 13 min, la visita es de test drive",13,,,30,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0002,AG-11-R2218,AG-11,2026-10,test drive,2026-10-08,18:00-18:50,Falta evidencia,"Audio de 9 min, la visita es de test drive",9,,,30,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0003,AG-11-R2167,AG-11,2026-11,salon,2026-11-04,10:00-10:40,Fotos,Faltan 3 fotos obligatorias,,,,15,reenviado y aprobado
+synthetic,DEV-0004,AG-11-R2218,AG-11,2026-10,test drive,2026-10-28,18:00-18:50,Falta evidencia,"Audio de 10 min, la visita es de test drive",10,,,30,anulado
+synthetic,DEV-0005,AG-11-R9731,AG-11,2026-10,competencia,2026-10-25,18:00-18:50,Falta evidencia,Se corta el audio justo en la parte del presupuesto,26,,,15,reenviado y aprobado
+synthetic,DEV-0006,AG-11-R6515,AG-11,2026-11,competencia,2026-11-05,10:00-10:40,Inconsistencia,Narrativa contradice P14 y además falta audio,,,,15,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0007,AG-11-R9052,AG-11,2026-10,competencia,2026-10-04,23:40-00:30,Fotos,Foto con fecha del día siguiente,,sí,"día siguiente, 00:10",15,reenviado y aprobado
+synthetic,DEV-0008,AG-11-R7303,AG-11,2026-09,taller,2026-09-17,10:00-10:40,Falta evidencia,Se corta el audio justo en la parte del presupuesto,28,,,20,reenviado y aprobado
+synthetic,DEV-0009,AG-11-R7963,AG-11,2026-10,taller,2026-10-13,18:00-18:50,Fotos,Falta la foto de la tarjeta del vendedor,,,,20,anulado
+synthetic,DEV-0010,AG-11-R6062,AG-11,2026-10,salon,2026-10-10,18:00-18:50,Falta evidencia,Audio cortado,,,,15,reenviado y aprobado
+synthetic,DEV-0011,AG-11-R6051,AG-11,2026-10,salon,2026-10-09,15:30-16:20,Falta evidencia,"Audio de 6 min, la visita es de salon",6,,,15,anulado
+synthetic,DEV-0012,AG-11-R6807,AG-11,2026-11,test drive,2026-11-21,10:00-10:40,Falta evidencia,Se corta el audio justo en la parte del presupuesto,43,,,30,sin cambios
+synthetic,DEV-0013,AG-11-R6834,AG-11,2026-10,salon,2026-10-22,10:00-10:40,Fotos,La foto es de otra sucursal,,sí,,15,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0014,AG-11-R7175,AG-11,2026-09,salon,2026-09-06,18:00-18:50,Falta evidencia,Se corta el audio justo en la parte del presupuesto,22,,,15,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0015,AG-11-R2719,AG-11,2026-10,test drive,2026-10-01,15:30-16:20,Inconsistencia,Bonificación vigente mal evaluada,,,,30,reenviado y aprobado
+synthetic,DEV-0016,AG-11-R1601,AG-11,2026-11,taller,2026-11-26,15:30-16:20,Fotos,Foto de la fachada sin fecha ni hora,,no,,20,reenviado y aprobado
+synthetic,DEV-0017,AG-11-R8032,AG-11,2026-09,test drive,2026-09-18,18:00-18:50,Falta evidencia,Se corta el audio justo en la parte del presupuesto,32,,,30,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0018,AG-11-R9790,AG-11,2026-11,taller,2026-11-23,18:00-18:50,Falta evidencia,Se corta el audio justo en la parte del presupuesto,30,,,20,anulado
+synthetic,DEV-0019,AG-11-R8314,AG-11,2026-09,test drive,2026-09-19,18:00-18:50,Falta evidencia,Audio cortado,,,,30,reenviado y aprobado
+synthetic,DEV-0020,AG-11-R2255,AG-11,2026-10,taller,2026-10-26,10:00-10:40,Fotos,"Foto borrosa, no se lee la patente",,sí,,20,reenviado y aprobado
+synthetic,DEV-0021,AG-11-R8500,AG-11,2026-10,salon,2026-10-18,15:30-16:20,Falta evidencia,Sin audio,0,,,15,reenviado y aprobado
+synthetic,DEV-0022,AG-11-R1601,AG-11,2026-11,taller,2026-11-07,15:30-16:20,Fotos,Foto de la fachada sin fecha ni hora,,no,,20,reenviado y aprobado
+synthetic,DEV-0023,AG-11-R3051,AG-11,2026-11,taller,2026-11-20,18:00-18:50,Fotos,Faltan 2 fotos obligatorias,,,,20,reenviado y devuelto de nuevo (otro motivo)
+synthetic,DEV-0024,AG-11-R9021,AG-11,2026-10,salon,2026-10-23,18:00-18:50,Otro,ver comentario,,,,15,anulado
+synthetic,DEV-0025,AG-11-R9264,AG-11,2026-10,salon,2026-10-25,18:00-18:50,Inconsistencia,Bonificación vigente mal evaluada,,,,15,sin cambios
+synthetic,DEV-0026,AG-11-R7804,AG-11,2026-10,salon,2026-10-27,10:00-10:40,,Devuelto,,,,15,reenviado y aprobado
+synthetic,DEV-0027,AG-11-R8854,AG-11,2026-10,salon,2026-10-17,15:30-16:20,Fotos,Foto de la fachada sin fecha ni hora,,no,,15,reenviado y aprobado
+synthetic,DEV-0028,AG-11-R7499,AG-11,2026-09,test drive,2026-09-07,18:00-18:50,Falta evidencia,Sin audio,0,,,30,reenviado y aprobado
+synthetic,DEV-0029,AG-11-R7407,AG-11,2026-09,competencia,2026-09-07,23:40-00:30,Fotos,Foto con fecha del día siguiente,,sí,"día siguiente, 00:10",15,sin cambios
+synthetic,DEV-0030,AG-11-R1654,AG-11,2026-09,competencia,2026-09-10,10:00-10:40,Falta evidencia,Audio cortado,,,,15,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0031,AG-11-R8402,AG-11,2026-09,salon,2026-09-05,15:30-16:20,Fotos,La foto es de otra sucursal,,sí,,15,reenviado y aprobado
+synthetic,DEV-0032,AG-11-R4525,AG-11,2026-09,salon,2026-09-15,15:30-16:20,Falta evidencia,Sin audio,0,,,15,anulado
+synthetic,DEV-0033,AG-11-R8545,AG-11,2026-11,test drive,2026-11-15,10:00-10:40,Fotos,Foto de la fachada sin fecha ni hora,,no,,30,reenviado y aprobado
+synthetic,DEV-0034,AG-11-R8476,AG-11,2026-09,test drive,2026-09-15,15:30-16:20,Falta evidencia,"Audio de 14 min, la visita es de test drive",14,,,30,reenviado y aprobado
+synthetic,DEV-0035,AG-11-R7614,AG-11,2026-11,test drive,2026-11-15,10:00-10:40,Falta evidencia,Sin audio,0,,,30,anulado
+synthetic,DEV-0036,AG-11-R4025,AG-11,2026-10,test drive,2026-10-10,18:00-18:50,Fotos,"Fotos sin datos, pasadas por WhatsApp",,no,,30,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0037,AG-11-R9348,AG-11,2026-11,salon,2026-11-17,18:00-18:50,Falta evidencia,Audio cortado,,,,15,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0038,AG-11-R7071,AG-11,2026-10,test drive,2026-10-10,10:00-10:40,Fotos,La foto tiene otra fecha que la visita,,sí,2026-10-08,30,anulado
+synthetic,DEV-0039,AG-11-R9363,AG-11,2026-11,test drive,2026-11-25,15:30-16:20,Inconsistencia,Bonificación vigente mal evaluada,,,,30,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0040,AG-11-R2237,AG-11,2026-11,test drive,2026-11-13,15:30-16:20,Fotos,"Foto borrosa, no se lee la patente",,sí,,30,reenviado y aprobado
+synthetic,DEV-0041,AG-11-R8545,AG-11,2026-11,test drive,2026-11-24,10:00-10:40,Fotos,Foto de la fachada sin fecha ni hora,,no,,30,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0042,AG-11-R5496,AG-11,2026-11,taller,2026-11-17,18:00-18:50,Falta evidencia,"Audio de 8 min, la visita es de taller",8,,,20,reenviado y aprobado
+synthetic,DEV-0043,AG-11-R7216,AG-11,2026-11,salon,2026-11-04,10:00-10:40,Otro,Devuelto,,,,15,reenviado y aprobado
+synthetic,DEV-0044,AG-11-R1352,AG-11,2026-11,salon,2026-11-09,10:00-10:40,Inconsistencia,Bonificación vigente mal evaluada,,,,15,anulado
+synthetic,DEV-0045,AG-11-R4854,AG-11,2026-10,salon,2026-10-13,15:30-16:20,Inconsistencia,Bonificación vigente mal evaluada,,,,15,sin cambios
+synthetic,DEV-0046,AG-11-R5069,AG-11,2026-11,taller,2026-11-26,18:00-18:50,Falta evidencia,Se corta el audio justo en la parte del presupuesto,28,,,20,sin cambios
+synthetic,DEV-0047,AG-11-R5185,AG-11,2026-11,competencia,2026-11-05,15:30-16:20,Falta evidencia,Sin audio,0,,,15,reenviado y aprobado
+synthetic,DEV-0048,AG-11-R5607,AG-11,2026-10,taller,2026-10-22,15:30-16:20,Falta evidencia,"Audio de 4 min, la visita es de taller",4,,,20,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0049,AG-11-R5015,AG-11,2026-11,taller,2026-11-06,10:00-10:40,,Devuelto,,,,20,reenviado y aprobado
+synthetic,DEV-0050,AG-11-R8402,AG-11,2026-09,salon,2026-09-16,18:00-18:50,Fotos,"Foto borrosa, no se lee la patente",,sí,,15,reenviado y aprobado
+synthetic,DEV-0051,AG-11-R2024,AG-11,2026-10,taller,2026-10-23,10:00-10:40,Falta evidencia,Se corta el audio justo en la parte del presupuesto,29,,,20,reenviado y aprobado
+synthetic,DEV-0052,AG-11-R3825,AG-11,2026-11,test drive,2026-11-14,15:30-16:20,,ver comentario,,,,30,sin cambios
+synthetic,DEV-0053,AG-11-R2599,AG-11,2026-11,competencia,2026-11-27,18:00-18:50,Fotos,Foto de la fachada sin fecha ni hora,,no,,15,sin cambios
+synthetic,DEV-0054,AG-11-R4408,AG-11,2026-10,competencia,2026-10-07,10:00-10:40,Fotos,Fotos del salón sin fecha,,no,,15,sin cambios
+synthetic,DEV-0055,AG-11-R1947,AG-11,2026-10,taller,2026-10-25,10:00-10:40,Fotos,Faltan 2 fotos obligatorias,,,,20,anulado
+synthetic,DEV-0056,AG-11-R8811,AG-11,2026-10,test drive,2026-10-11,10:00-10:40,Falta evidencia,Audio cortado,,,,30,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0057,AG-11-R9037,AG-11,2026-10,test drive,2026-10-04,10:00-10:40,Fotos,Faltan 3 fotos obligatorias,,,,30,reenviado y aprobado
+synthetic,DEV-0058,AG-11-R3555,AG-11,2026-11,salon,2026-11-07,15:30-16:20,Inconsistencia,Narrativa contradice P14 y además falta audio,,,,15,reenviado y aprobado
+synthetic,DEV-0059,AG-11-R5483,AG-11,2026-11,salon,2026-11-20,15:30-16:20,Fotos,Foto de la fachada sin fecha ni hora,,no,,15,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0060,AG-11-R9057,AG-11,2026-11,test drive,2026-11-25,23:40-00:30,Fotos,Foto con fecha del día siguiente,,sí,"día siguiente, 00:10",30,anulado
+synthetic,DEV-0061,AG-11-R3181,AG-11,2026-10,salon,2026-10-21,18:00-18:50,Falta evidencia,Sin audio,0,,,15,anulado
+synthetic,DEV-0062,AG-11-R4362,AG-11,2026-10,salon,2026-10-14,18:00-18:50,Otro,Devuelto,,,,15,anulado
+synthetic,DEV-0063,AG-11-R5678,AG-11,2026-11,taller,2026-11-13,18:00-18:50,Falta evidencia,"Audio de 13 min, la visita es de taller",13,,,20,reenviado y aprobado
+synthetic,DEV-0064,AG-11-R6199,AG-11,2026-11,taller,2026-11-11,18:00-18:50,Fotos,Foto de la fachada sin fecha ni hora,,no,,20,sin cambios
+synthetic,DEV-0065,AG-11-R5439,AG-11,2026-09,competencia,2026-09-14,18:00-18:50,Fotos,Faltan 3 fotos obligatorias,,,,15,reenviado y aprobado
+synthetic,DEV-0066,AG-11-R8863,AG-11,2026-09,salon,2026-09-18,10:00-10:40,Inconsistencia,Dice que no le ofrecieron financiación y puso que sí,,,,15,reenviado y aprobado
+synthetic,DEV-0067,AG-11-R1604,AG-11,2026-11,test drive,2026-11-01,10:00-10:40,Inconsistencia,Dice que no le ofrecieron financiación y puso que sí,,,,30,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0068,AG-11-R2939,AG-11,2026-11,test drive,2026-11-28,15:30-16:20,Inconsistencia,Dice que no le ofrecieron financiación y puso que sí,,,,30,reenviado y aprobado
+synthetic,DEV-0069,AG-11-R1179,AG-11,2026-09,salon,2026-09-21,10:00-10:40,Fotos,Faltan 3 fotos obligatorias,,,,15,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0070,AG-11-R2366,AG-11,2026-11,salon,2026-11-20,15:30-16:20,Otro,ver comentario,,,,15,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0071,AG-11-R2255,AG-11,2026-10,taller,2026-10-27,15:30-16:20,Fotos,"Foto borrosa, no se lee la patente",,sí,,20,reenviado y aprobado
+synthetic,DEV-0072,AG-11-R2449,AG-11,2026-10,competencia,2026-10-13,15:30-16:20,Falta evidencia,Sin audio,0,,,15,anulado
+synthetic,DEV-0073,AG-11-R5648,AG-11,2026-10,salon,2026-10-02,15:30-16:20,Falta evidencia,Sin audio,0,,,15,anulado
+synthetic,DEV-0074,AG-11-R6807,AG-11,2026-11,test drive,2026-11-07,15:30-16:20,Falta evidencia,Se corta el audio justo en la parte del presupuesto,41,,,30,reenviado y aprobado
+synthetic,DEV-0075,AG-11-R8737,AG-11,2026-11,test drive,2026-11-28,18:00-18:50,Inconsistencia,Bonificación vigente mal evaluada,,,,30,reenviado y aprobado
+synthetic,DEV-0076,AG-11-R6638,AG-11,2026-09,salon,2026-09-24,10:00-10:40,Inconsistencia,Bonificación vigente mal evaluada,,,,15,sin cambios
+synthetic,DEV-0077,AG-11-R3815,AG-11,2026-09,competencia,2026-09-04,15:30-16:20,Fotos,Faltan 1 fotos obligatorias,,,,15,reenviado y aprobado
+synthetic,DEV-0078,AG-11-R1669,AG-11,2026-10,salon,2026-10-21,15:30-16:20,Falta evidencia,Audio cortado,,,,15,anulado
+synthetic,DEV-0079,AG-11-R4408,AG-11,2026-10,competencia,2026-10-22,15:30-16:20,Fotos,"Fotos sin datos, pasadas por WhatsApp",,no,,15,reenviado y aprobado
+synthetic,DEV-0080,AG-11-R6472,AG-11,2026-10,salon,2026-10-28,15:30-16:20,Falta evidencia,Se corta el audio justo en la parte del presupuesto,26,,,15,reenviado y aprobado
+synthetic,DEV-0081,AG-11-R9257,AG-11,2026-09,test drive,2026-09-24,10:00-10:40,Fotos,La foto de la OR es del mostrador,,sí,,30,sin cambios
+synthetic,DEV-0082,AG-11-R8005,AG-11,2026-10,salon,2026-10-26,15:30-16:20,Falta evidencia,Sin audio,0,,,15,reenviado y aprobado
+synthetic,DEV-0083,AG-11-R8778,AG-11,2026-10,salon,2026-10-20,23:40-00:30,Fotos,Foto con fecha del día siguiente,,sí,"día siguiente, 00:10",15,reenviado y aprobado
+synthetic,DEV-0084,AG-11-R8373,AG-11,2026-10,salon,2026-10-19,18:00-18:50,Fotos,"Foto borrosa, no se lee la patente",,sí,,15,reenviado y aprobado
+synthetic,DEV-0085,AG-11-R5503,AG-11,2026-10,test drive,2026-10-17,18:00-18:50,Inconsistencia,Narrativa no coincide con el puntaje de P12,,,,30,reenviado y aprobado
+synthetic,DEV-0086,AG-11-R9722,AG-11,2026-10,taller,2026-10-24,15:30-16:20,,Devuelto,,,,20,reenviado y aprobado
+synthetic,DEV-0087,AG-11-R7579,AG-11,2026-10,salon,2026-10-05,18:00-18:50,Fotos,La foto es de otra sucursal,,sí,,15,reenviado y aprobado
+synthetic,DEV-0088,AG-11-R8038,AG-11,2026-10,salon,2026-10-09,15:30-16:20,Fotos,Falta la foto del tablero de precios,,,,15,reenviado y aprobado
+synthetic,DEV-0089,AG-11-R9101,AG-11,2026-11,salon,2026-11-09,18:00-18:50,Falta evidencia,Se corta el audio justo en la parte del presupuesto,19,,,15,reenviado y aprobado
+synthetic,DEV-0090,AG-11-R5594,AG-11,2026-09,salon,2026-09-20,18:00-18:50,Falta evidencia,Se corta el audio justo en la parte del presupuesto,17,,,15,anulado
+synthetic,DEV-0091,AG-11-R5741,AG-11,2026-09,salon,2026-09-19,10:00-10:40,Inconsistencia,Bonificación vigente mal evaluada,,,,15,reenviado y aprobado
+synthetic,DEV-0092,AG-11-R2366,AG-11,2026-11,salon,2026-11-13,18:00-18:50,,Devuelto,,,,15,anulado
+synthetic,DEV-0093,AG-11-R5683,AG-11,2026-09,salon,2026-09-08,15:30-16:20,Inconsistencia,Bonificación vigente mal evaluada,,,,15,reenviado y aprobado
+synthetic,DEV-0094,AG-11-R6185,AG-11,2026-09,taller,2026-09-10,18:00-18:50,Falta evidencia,"Audio de 13 min, la visita es de taller",13,,,20,anulado
+synthetic,DEV-0095,AG-11-R2368,AG-11,2026-09,salon,2026-09-04,10:00-10:40,Falta evidencia,"Audio de 7 min, la visita es de salon",7,,,15,anulado
+synthetic,DEV-0096,AG-11-R2456,AG-11,2026-09,competencia,2026-09-23,10:00-10:40,Fotos,Falta la foto del tablero de precios,,,,15,reenviado y aprobado
+synthetic,DEV-0097,AG-11-R9827,AG-11,2026-10,salon,2026-10-18,18:00-18:50,Falta evidencia,Sin audio,0,,,15,reenviado y aprobado
+synthetic,DEV-0098,AG-11-R2609,AG-11,2026-11,competencia,2026-11-05,15:30-16:20,Fotos,Faltan 3 fotos obligatorias,,,,15,anulado
+synthetic,DEV-0099,AG-11-R9585,AG-11,2026-10,salon,2026-10-06,10:00-10:40,,,,,,15,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0100,AG-11-R5943,AG-11,2026-09,salon,2026-09-20,15:30-16:20,Falta evidencia,Audio cortado,,,,15,sin cambios
+synthetic,DEV-0101,AG-11-R3525,AG-11,2026-09,test drive,2026-09-12,18:00-18:50,Inconsistencia,Dice que no le ofrecieron financiación y puso que sí,,,,30,reenviado y aprobado
+synthetic,DEV-0102,AG-11-R1371,AG-11,2026-10,taller,2026-10-28,18:00-18:50,Falta evidencia,Sin audio,0,,,20,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0103,AG-11-R5316,AG-11,2026-11,test drive,2026-11-10,10:00-10:40,Fotos,La foto de la OR es del mostrador,,sí,,30,reenviado y aprobado
+synthetic,DEV-0104,AG-11-R4991,AG-11,2026-09,competencia,2026-09-02,10:00-10:40,Falta evidencia,"Audio de 10 min, la visita es de competencia",10,,,15,reenviado y aprobado
+synthetic,DEV-0105,AG-11-R9679,AG-11,2026-11,test drive,2026-11-11,10:00-10:40,Falta evidencia,Se corta el audio justo en la parte del presupuesto,40,,,30,sin cambios
+synthetic,DEV-0106,AG-12-R1975,AG-12,2026-11,test drive,2026-11-03,18:00-18:50,Fotos,Faltan 2 fotos obligatorias,,,,30,reenviado y aprobado
+synthetic,DEV-0107,AG-12-R2350,AG-12,2026-09,test drive,2026-09-11,18:00-18:50,Fotos,"Fotos sin datos, pasadas por WhatsApp",,no,,30,reenviado y aprobado
+synthetic,DEV-0108,AG-12-R8278,AG-12,2026-10,taller,2026-10-11,15:30-16:20,Falta evidencia,"Audio de 5 min, la visita es de taller",5,,,,reenviado y aprobado
+synthetic,DEV-0109,AG-12-R2034,AG-12,2026-09,salon,2026-09-13,15:30-16:20,Fotos,Faltan 3 fotos obligatorias,,,,15,anulado
+synthetic,DEV-0110,AG-12-R9865,AG-12,2026-11,salon,2026-11-16,15:30-16:20,Fotos,Fotos del salón sin fecha,,no,,15,reenviado y aprobado
+synthetic,DEV-0111,AG-12-R9390,AG-12,2026-10,salon,2026-10-25,15:30-16:20,Fotos,Falta la foto del lavadero,,,,15,reenviado y aprobado
+synthetic,DEV-0112,AG-12-R3435,AG-12,2026-10,salon,2026-10-14,10:00-10:40,Fotos,"Fotos sin datos, pasadas por WhatsApp",,no,,15,sin cambios
+synthetic,DEV-0113,AG-12-R5751,AG-12,2026-11,salon,2026-11-06,15:30-16:20,Inconsistencia,Bonificación vigente mal evaluada,,,,15,reenviado y aprobado
+synthetic,DEV-0114,AG-12-R3337,AG-12,2026-11,test drive,2026-11-03,18:00-18:50,Falta evidencia,Audio cortado,,,,30,sin cambios
+synthetic,DEV-0115,AG-12-R1324,AG-12,2026-10,salon,2026-10-07,15:30-16:20,Fotos,Falta la foto de la tarjeta del vendedor,,,,15,reenviado y aprobado
+synthetic,DEV-0116,AG-12-R3180,AG-12,2026-09,test drive,2026-09-07,10:00-10:40,Fotos,Falta la foto de la tarjeta del vendedor,,,,30,reenviado y aprobado
+synthetic,DEV-0117,AG-12-R5587,AG-12,2026-09,salon,2026-09-18,18:00-18:50,Falta evidencia,Se corta el audio justo en la parte del presupuesto,28,,,15,reenviado y aprobado
+synthetic,DEV-0118,AG-12-R6141,AG-12,2026-09,taller,2026-09-27,18:00-18:50,Falta evidencia,Audio cortado,,,,,anulado
+synthetic,DEV-0119,AG-12-R2023,AG-12,2026-11,test drive,2026-11-22,18:00-18:50,Falta evidencia,"Audio de 7 min, la visita es de test drive",7,,,30,reenviado y aprobado
+synthetic,DEV-0120,AG-12-R4980,AG-12,2026-11,competencia,2026-11-11,10:00-10:40,Falta evidencia,Sin audio,0,,,,reenviado y aprobado
+synthetic,DEV-0121,AG-12-R2543,AG-12,2026-10,competencia,2026-10-15,10:00-10:40,Inconsistencia,Bonificación vigente mal evaluada,,,,,anulado
+synthetic,DEV-0122,AG-12-R9451,AG-12,2026-09,salon,2026-09-18,15:30-16:20,,,,,,15,sin cambios
+synthetic,DEV-0123,AG-12-R5587,AG-12,2026-09,salon,2026-09-18,15:30-16:20,Falta evidencia,Se corta el audio justo en la parte del presupuesto,19,,,15,reenviado y aprobado
+synthetic,DEV-0124,AG-12-R1324,AG-12,2026-10,salon,2026-10-26,10:00-10:40,Fotos,Falta la foto del tablero de precios,,,,15,reenviado y aprobado
+synthetic,DEV-0125,AG-12-R5841,AG-12,2026-11,taller,2026-11-15,15:30-16:20,Fotos,Faltan 3 fotos obligatorias,,,,,anulado
+synthetic,DEV-0126,AG-12-R9368,AG-12,2026-11,salon,2026-11-13,10:00-10:40,Fotos,La foto de la OR es del mostrador,,sí,,15,reenviado y aprobado
+synthetic,DEV-0127,AG-12-R2912,AG-12,2026-09,salon,2026-09-09,10:00-10:40,Falta evidencia,Audio cortado,,,,15,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0128,AG-12-R3337,AG-12,2026-11,test drive,2026-11-10,18:00-18:50,Falta evidencia,Audio cortado,,,,30,reenviado y aprobado
+synthetic,DEV-0129,AG-12-R6482,AG-12,2026-10,salon,2026-10-20,15:30-16:20,Falta evidencia,Audio cortado,,,,15,anulado
+synthetic,DEV-0130,AG-12-R9366,AG-12,2026-10,salon,2026-10-05,10:00-10:40,,,,,,15,reenviado y aprobado
+synthetic,DEV-0131,AG-12-R8723,AG-12,2026-09,test drive,2026-09-28,15:30-16:20,Falta evidencia,Audio cortado,,,,30,reenviado y aprobado
+synthetic,DEV-0132,AG-12-R9865,AG-12,2026-11,salon,2026-11-07,15:30-16:20,Fotos,Foto de la fachada sin fecha ni hora,,no,,15,anulado
+synthetic,DEV-0133,AG-12-R8691,AG-12,2026-09,competencia,2026-09-19,15:30-16:20,Fotos,Fotos del salón sin fecha,,no,,,anulado
+synthetic,DEV-0134,AG-12-R3435,AG-12,2026-10,salon,2026-10-17,15:30-16:20,Fotos,Foto de la fachada sin fecha ni hora,,no,,15,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0135,AG-12-R1001,AG-12,2026-09,taller,2026-09-09,15:30-16:20,Fotos,Foto de la fachada sin fecha ni hora,,no,,,reenviado y aprobado
+synthetic,DEV-0136,AG-12-R2494,AG-12,2026-10,salon,2026-10-05,18:00-18:50,Falta evidencia,"Audio de 11 min, la visita es de salon",11,,,15,reenviado y aprobado
+synthetic,DEV-0137,AG-12-R3255,AG-12,2026-09,salon,2026-09-04,10:00-10:40,Falta evidencia,Audio cortado,,,,15,reenviado y aprobado
+synthetic,DEV-0138,AG-12-R9335,AG-12,2026-10,salon,2026-10-22,15:30-16:20,Fotos,La foto tiene otra fecha que la visita,,sí,2026-09-12,15,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0139,AG-12-R1575,AG-12,2026-10,salon,2026-10-02,10:00-10:40,Falta evidencia,"Audio de 12 min, la visita es de salon",12,,,15,reenviado y aprobado
+synthetic,DEV-0140,AG-12-R8832,AG-12,2026-11,taller,2026-11-07,18:00-18:50,Falta evidencia,"Audio de 14 min, la visita es de taller",14,,,,anulado
+synthetic,DEV-0141,AG-12-R1400,AG-12,2026-10,competencia,2026-10-23,10:00-10:40,Fotos,Foto de la fachada sin fecha ni hora,,no,,,reenviado y aprobado
+synthetic,DEV-0142,AG-12-R9529,AG-12,2026-09,taller,2026-09-01,15:30-16:20,Fotos,"Foto borrosa, no se lee la patente",,sí,,,sin cambios
+synthetic,DEV-0143,AG-12-R3337,AG-12,2026-11,test drive,2026-11-22,15:30-16:20,Falta evidencia,Audio cortado,,,,30,reenviado y aprobado
+synthetic,DEV-0144,AG-12-R2081,AG-12,2026-09,salon,2026-09-01,18:00-18:50,Falta evidencia,Audio cortado,,,,15,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0145,AG-12-R5170,AG-12,2026-11,taller,2026-11-16,10:00-10:40,Falta evidencia,"Audio de 7 min, la visita es de taller",7,,,,anulado
+synthetic,DEV-0146,AG-12-R7539,AG-12,2026-11,salon,2026-11-17,18:00-18:50,Inconsistencia,Puntaje de saludo mal; faltan fotos del salón,,,,15,reenviado y aprobado
+synthetic,DEV-0147,AG-12-R5209,AG-12,2026-09,taller,2026-09-08,10:00-10:40,Fotos,Falta la foto de la orden de reparación,,,,,reenviado y aprobado
+synthetic,DEV-0148,AG-12-R3762,AG-12,2026-09,taller,2026-09-05,15:30-16:20,Falta evidencia,Sin audio,0,,,,reenviado y devuelto de nuevo (otro motivo)
+synthetic,DEV-0149,AG-12-R8484,AG-12,2026-11,taller,2026-11-09,10:00-10:40,Falta evidencia,"Audio de 11 min, la visita es de taller",11,,,,reenviado y aprobado
+synthetic,DEV-0150,AG-12-R7955,AG-12,2026-10,salon,2026-10-15,15:30-16:20,Falta evidencia,Sin audio,0,,,15,reenviado y aprobado
+synthetic,DEV-0151,AG-12-R1274,AG-12,2026-10,test drive,2026-10-28,15:30-16:20,Inconsistencia,Bonificación vigente mal evaluada,,,,30,reenviado y aprobado
+synthetic,DEV-0152,AG-12-R3500,AG-12,2026-09,competencia,2026-09-25,15:30-16:20,Falta evidencia,Se corta el audio justo en la parte del presupuesto,31,,,,reenviado y aprobado
+synthetic,DEV-0153,AG-12-R6583,AG-12,2026-10,salon,2026-10-25,10:00-10:40,Falta evidencia,Audio cortado,,,,15,sin cambios
+synthetic,DEV-0154,AG-12-R4528,AG-12,2026-09,test drive,2026-09-08,15:30-16:20,Fotos,"Fotos sin datos, pasadas por WhatsApp",,no,,30,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0155,AG-12-R3136,AG-12,2026-11,competencia,2026-11-26,15:30-16:20,Fotos,Fotos del salón sin fecha,,no,,,anulado
+synthetic,DEV-0156,AG-12-R8848,AG-12,2026-11,salon,2026-11-10,18:00-18:50,Fotos,Falta la foto de la orden de reparación,,,,15,reenviado y aprobado
+synthetic,DEV-0157,AG-12-R8412,AG-12,2026-11,test drive,2026-11-14,15:30-16:20,Inconsistencia,Puntaje de saludo mal; faltan fotos del salón,,,,30,reenviado y aprobado
+synthetic,DEV-0158,AG-12-R8520,AG-12,2026-10,salon,2026-10-20,10:00-10:40,Otro,,,,,15,sin cambios
+synthetic,DEV-0159,AG-12-R3941,AG-12,2026-10,test drive,2026-10-11,15:30-16:20,Falta evidencia,Se corta el audio justo en la parte del presupuesto,44,,,30,reenviado y aprobado
+synthetic,DEV-0160,AG-12-R4691,AG-12,2026-09,test drive,2026-09-24,15:30-16:20,Inconsistencia,Bonificación vigente mal evaluada,,,,30,reenviado y aprobado
+synthetic,DEV-0161,AG-12-R2565,AG-12,2026-09,test drive,2026-09-11,18:00-18:50,Inconsistencia,Dice que no le ofrecieron financiación y puso que sí,,,,30,reenviado y aprobado
+synthetic,DEV-0162,AG-12-R1532,AG-12,2026-09,salon,2026-09-28,10:00-10:40,Falta evidencia,Sin audio,0,,,15,reenviado y aprobado
+synthetic,DEV-0163,AG-12-R8064,AG-12,2026-11,test drive,2026-11-14,18:00-18:50,Inconsistencia,Narrativa no coincide con el puntaje de P12,,,,30,reenviado y aprobado
+synthetic,DEV-0164,AG-12-R3884,AG-12,2026-09,test drive,2026-09-16,18:00-18:50,,Devuelto,,,,30,reenviado y aprobado
+synthetic,DEV-0165,AG-12-R5873,AG-12,2026-10,taller,2026-10-08,10:00-10:40,Falta evidencia,Sin audio,0,,,,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0166,AG-12-R1164,AG-12,2026-09,test drive,2026-09-23,15:30-16:20,Fotos,La foto tiene otra fecha que la visita,,sí,2026-11-02,30,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0167,AG-12-R7490,AG-12,2026-11,taller,2026-11-09,18:00-18:50,Inconsistencia,Bonificación vigente mal evaluada,,,,,reenviado y aprobado
+synthetic,DEV-0168,AG-12-R8520,AG-12,2026-11,taller,2026-11-01,18:00-18:50,Inconsistencia,Narrativa contradice P14 y además falta audio,,,,,reenviado y aprobado
+synthetic,DEV-0169,AG-12-R7399,AG-12,2026-09,salon,2026-09-19,10:00-10:40,Falta evidencia,Audio cortado,,,,15,reenviado y devuelto de nuevo (otro motivo)
+synthetic,DEV-0170,AG-12-R8131,AG-12,2026-11,salon,2026-11-12,10:00-10:40,Falta evidencia,Se corta el audio justo en la parte del presupuesto,30,,,15,sin cambios
+synthetic,DEV-0171,AG-12-R5051,AG-12,2026-10,test drive,2026-10-04,15:30-16:20,Inconsistencia,Bonificación vigente mal evaluada,,,,30,reenviado y aprobado
+synthetic,DEV-0172,AG-12-R6619,AG-12,2026-11,salon,2026-11-28,10:00-10:40,Falta evidencia,"Audio de 13 min, la visita es de salon",13,,,15,anulado
+synthetic,DEV-0173,AG-12-R3063,AG-12,2026-10,salon,2026-10-06,15:30-16:20,Falta evidencia,Audio cortado,,,,15,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0174,AG-12-R2377,AG-12,2026-11,salon,2026-11-08,15:30-16:20,Falta evidencia,Audio cortado,,,,15,anulado
+synthetic,DEV-0175,AG-12-R9392,AG-12,2026-09,competencia,2026-09-16,15:30-16:20,Falta evidencia,"Audio de 4 min, la visita es de competencia",4,,,,anulado
+synthetic,DEV-0176,AG-12-R6902,AG-12,2026-11,salon,2026-11-09,10:00-10:40,Falta evidencia,Audio cortado,,,,15,reenviado y aprobado
+synthetic,DEV-0177,AG-12-R8683,AG-12,2026-11,test drive,2026-11-02,15:30-16:20,Fotos,"Foto borrosa, no se lee la patente",,sí,,30,sin cambios
+synthetic,DEV-0178,AG-12-R1357,AG-12,2026-10,taller,2026-10-01,18:00-18:50,Falta evidencia,Sin audio,0,,,,reenviado y aprobado
+synthetic,DEV-0179,AG-12-R6814,AG-12,2026-11,taller,2026-11-26,10:00-10:40,Falta evidencia,"Audio de 5 min, la visita es de taller",5,,,,sin cambios
+synthetic,DEV-0180,AG-12-R8931,AG-12,2026-10,salon,2026-10-08,15:30-16:20,Falta evidencia,Sin audio,0,,,15,anulado
+synthetic,DEV-0181,AG-12-R8211,AG-12,2026-10,taller,2026-10-13,15:30-16:20,Inconsistencia,Narrativa no coincide con el puntaje de P12,,,,,reenviado y aprobado
+synthetic,DEV-0182,AG-12-R6550,AG-12,2026-11,test drive,2026-11-01,18:00-18:50,,,,,,30,anulado
+synthetic,DEV-0183,AG-12-R3500,AG-12,2026-09,competencia,2026-09-19,15:30-16:20,Falta evidencia,Se corta el audio justo en la parte del presupuesto,32,,,,reenviado y aprobado
+synthetic,DEV-0184,AG-12-R9342,AG-12,2026-09,salon,2026-09-26,10:00-10:40,Falta evidencia,Se corta el audio justo en la parte del presupuesto,30,,,15,reenviado y aprobado
+synthetic,DEV-0185,AG-12-R5751,AG-12,2026-11,salon,2026-11-02,15:30-16:20,Inconsistencia,Dice que no le ofrecieron financiación y puso que sí,,,,15,reenviado y aprobado
+synthetic,DEV-0186,AG-12-R4436,AG-12,2026-10,taller,2026-10-16,10:00-10:40,Inconsistencia,Bonificación vigente mal evaluada,,,,,reenviado y aprobado
+synthetic,DEV-0187,AG-12-R9666,AG-12,2026-11,salon,2026-11-11,10:00-10:40,Falta evidencia,Audio cortado,,,,15,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0188,AG-12-R3842,AG-12,2026-10,competencia,2026-10-06,18:00-18:50,Fotos,Fotos del salón sin fecha,,no,,,reenviado y aprobado
+synthetic,DEV-0189,AG-12-R7539,AG-12,2026-09,taller,2026-09-26,10:00-10:40,Falta evidencia,Audio cortado,,,,,reenviado y aprobado
+synthetic,DEV-0190,AG-12-R3337,AG-12,2026-11,test drive,2026-11-17,10:00-10:40,Falta evidencia,Audio cortado,,,,30,reenviado y aprobado
+synthetic,DEV-0191,AG-12-R3200,AG-12,2026-11,test drive,2026-11-04,10:00-10:40,Falta evidencia,Audio cortado,,,,30,reenviado y aprobado
+synthetic,DEV-0192,AG-12-R2722,AG-12,2026-09,salon,2026-09-21,15:30-16:20,Fotos,"Foto borrosa, no se lee la patente",,sí,,15,reenviado y aprobado
+synthetic,DEV-0193,AG-12-R6473,AG-12,2026-11,test drive,2026-11-09,18:00-18:50,Falta evidencia,Sin audio,0,,,30,reenviado y aprobado
+synthetic,DEV-0194,AG-12-R6227,AG-12,2026-10,taller,2026-10-10,18:00-18:50,Falta evidencia,Sin audio,0,,,,reenviado y aprobado
+synthetic,DEV-0195,AG-12-R9365,AG-12,2026-09,test drive,2026-09-21,18:00-18:50,Falta evidencia,Sin audio,0,,,30,sin cambios
+synthetic,DEV-0196,AG-13-R6437,AG-13,2026-09,salon,2026-09-14,10:00-10:40,Inconsistencia,Dice que no le ofrecieron financiación y puso que sí,,,,12,reenviado y aprobado
+synthetic,DEV-0197,AG-13-R5013,AG-13,2026-11,test drive,2026-11-24,15:30-16:20,Falta evidencia,"Audio de 11 min, la visita es de test drive",11,,,35,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0198,AG-13-R4394,AG-13,2026-11,salon,2026-11-14,10:00-10:40,Fotos,Foto de la fachada sin fecha ni hora,,no,,12,anulado
+synthetic,DEV-0199,AG-13-R4394,AG-13,2026-11,salon,2026-11-14,15:30-16:20,Fotos,Foto de la fachada sin fecha ni hora,,no,,12,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0200,AG-13-R1046,AG-13,2026-09,competencia,2026-09-18,18:00-18:50,Falta evidencia,Audio cortado,,,,,sin cambios
+synthetic,DEV-0201,AG-13-R8623,AG-13,2026-11,salon,2026-11-18,10:00-10:40,Inconsistencia,Bonificación vigente mal evaluada,,,,12,reenviado y aprobado
+synthetic,DEV-0202,AG-13-R8623,AG-13,2026-11,salon,2026-11-23,18:00-18:50,Inconsistencia,Bonificación vigente mal evaluada,,,,12,sin cambios
+synthetic,DEV-0203,AG-13-R4394,AG-13,2026-11,salon,2026-11-05,10:00-10:40,Fotos,"Fotos sin datos, pasadas por WhatsApp",,no,,12,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0204,AG-13-R9642,AG-13,2026-11,test drive,2026-11-09,10:00-10:40,Inconsistencia,Bonificación vigente mal evaluada,,,,35,reenviado y aprobado
+synthetic,DEV-0205,AG-13-R9887,AG-13,2026-10,salon,2026-10-03,15:30-16:20,Inconsistencia,Dice que no le ofrecieron financiación y puso que sí,,,,12,reenviado y aprobado
+synthetic,DEV-0206,AG-13-R1237,AG-13,2026-09,test drive,2026-09-06,15:30-16:20,Inconsistencia,Puntaje de saludo mal; faltan fotos del salón,,,,35,sin cambios
+synthetic,DEV-0207,AG-13-R5013,AG-13,2026-11,test drive,2026-11-04,18:00-18:50,Falta evidencia,"Audio de 11 min, la visita es de test drive",11,,,35,anulado
+synthetic,DEV-0208,AG-13-R5013,AG-13,2026-11,test drive,2026-11-24,18:00-18:50,Falta evidencia,"Audio de 8 min, la visita es de test drive",8,,,35,anulado
+synthetic,DEV-0209,AG-13-R1651,AG-13,2026-09,salon,2026-09-17,15:30-16:20,Falta evidencia,Se corta el audio justo en la parte del presupuesto,19,,,12,reenviado y aprobado
+synthetic,DEV-0210,AG-13-R6786,AG-13,2026-10,salon,2026-10-09,10:00-10:40,Fotos,La foto es de otra sucursal,,sí,,12,reenviado y aprobado
+synthetic,DEV-0211,AG-13-R6415,AG-13,2026-09,taller,2026-09-21,18:00-18:50,Inconsistencia,Dice que no le ofrecieron financiación y puso que sí,,,,20,reenviado y aprobado
+synthetic,DEV-0212,AG-13-R8435,AG-13,2026-09,test drive,2026-09-26,15:30-16:20,Fotos,La foto de la OR es del mostrador,,sí,,35,reenviado y aprobado
+synthetic,DEV-0213,AG-13-R1929,AG-13,2026-11,test drive,2026-11-21,15:30-16:20,Falta evidencia,Sin audio,0,,,35,anulado
+synthetic,DEV-0214,AG-13-R9005,AG-13,2026-10,taller,2026-10-09,18:00-18:50,Falta evidencia,Sin audio,0,,,20,anulado
+synthetic,DEV-0215,AG-13-R1929,AG-13,2026-11,test drive,2026-11-15,15:30-16:20,Falta evidencia,Sin audio,0,,,35,anulado
+synthetic,DEV-0216,AG-13-R8550,AG-13,2026-10,taller,2026-10-24,10:00-10:40,Fotos,Faltan 3 fotos obligatorias,,,,20,reenviado y aprobado
+synthetic,DEV-0217,AG-13-R5687,AG-13,2026-09,salon,2026-09-05,15:30-16:20,Fotos,Foto de la fachada sin fecha ni hora,,no,,12,reenviado y aprobado
+synthetic,DEV-0218,AG-13-R9005,AG-13,2026-10,taller,2026-10-07,18:00-18:50,Falta evidencia,Sin audio,0,,,20,reenviado y aprobado
+synthetic,DEV-0219,AG-13-R6188,AG-13,2026-09,test drive,2026-09-19,15:30-16:20,Falta evidencia,Audio cortado,,,,35,reenviado y aprobado
+synthetic,DEV-0220,AG-13-R2194,AG-13,2026-09,competencia,2026-09-23,15:30-16:20,Fotos,Fotos del salón sin fecha,,no,,,anulado
+synthetic,DEV-0221,AG-13-R8958,AG-13,2026-11,salon,2026-11-20,10:00-10:40,Fotos,Foto de la fachada sin fecha ni hora,,no,,12,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0222,AG-13-R9878,AG-13,2026-09,salon,2026-09-19,15:30-16:20,Fotos,"Fotos sin datos, pasadas por WhatsApp",,no,,12,reenviado y aprobado
+synthetic,DEV-0223,AG-13-R9213,AG-13,2026-10,competencia,2026-10-24,18:00-18:50,Fotos,Falta la foto de la orden de reparación,,,,,sin cambios
+synthetic,DEV-0224,AG-13-R7321,AG-13,2026-10,taller,2026-10-06,15:30-16:20,Falta evidencia,"Audio de 5 min, la visita es de taller",5,,,20,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0225,AG-13-R5593,AG-13,2026-09,salon,2026-09-24,15:30-16:20,Fotos,Falta la foto del tablero de precios,,,,12,reenviado y aprobado
+synthetic,DEV-0226,AG-13-R6786,AG-13,2026-10,salon,2026-10-22,15:30-16:20,Fotos,"Foto borrosa, no se lee la patente",,sí,,12,reenviado y aprobado
+synthetic,DEV-0227,AG-13-R9332,AG-13,2026-09,taller,2026-09-11,10:00-10:40,Falta evidencia,Sin audio,0,,,20,reenviado y aprobado
+synthetic,DEV-0228,AG-13-R6307,AG-13,2026-10,salon,2026-10-22,18:00-18:50,Falta evidencia,Se corta el audio justo en la parte del presupuesto,18,,,12,reenviado y aprobado
+synthetic,DEV-0229,AG-13-R6253,AG-13,2026-09,competencia,2026-09-20,15:30-16:20,Falta evidencia,Sin audio,0,,,,reenviado y aprobado
+synthetic,DEV-0230,AG-13-R3658,AG-13,2026-10,taller,2026-10-11,10:00-10:40,Fotos,La foto de la OR es del mostrador,,sí,,20,anulado
+synthetic,DEV-0231,AG-13-R2539,AG-13,2026-11,salon,2026-11-06,15:30-16:20,Fotos,Falta la foto de la tarjeta del vendedor,,,,12,reenviado y aprobado
+synthetic,DEV-0232,AG-13-R8949,AG-13,2026-09,competencia,2026-09-17,18:00-18:50,Fotos,Foto de la fachada sin fecha ni hora,,no,,,reenviado y aprobado
+synthetic,DEV-0233,AG-13-R3509,AG-13,2026-11,salon,2026-11-12,18:00-18:50,Fotos,Fotos del salón sin fecha,,no,,12,reenviado y aprobado
+synthetic,DEV-0234,AG-13-R4286,AG-13,2026-11,taller,2026-11-23,18:00-18:50,Inconsistencia,Dice que no le ofrecieron financiación y puso que sí,,,,20,anulado
+synthetic,DEV-0235,AG-13-R4286,AG-13,2026-11,salon,2026-11-05,18:00-18:50,Inconsistencia,Bonificación vigente mal evaluada,,,,12,anulado
+synthetic,DEV-0236,AG-13-R3244,AG-13,2026-11,salon,2026-11-14,18:00-18:50,Fotos,Faltan 1 fotos obligatorias,,,,12,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0237,AG-13-R6514,AG-13,2026-11,taller,2026-11-03,15:30-16:20,Falta evidencia,Sin audio,0,,,20,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0238,AG-13-R9750,AG-13,2026-10,test drive,2026-10-05,18:00-18:50,Falta evidencia,"Audio de 12 min, la visita es de test drive",12,,,35,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0239,AG-13-R7798,AG-13,2026-10,test drive,2026-10-19,15:30-16:20,Fotos,"Fotos sin datos, pasadas por WhatsApp",,no,,35,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0240,AG-13-R9506,AG-13,2026-09,test drive,2026-09-07,15:30-16:20,Fotos,Faltan 2 fotos obligatorias,,,,35,reenviado y aprobado
+synthetic,DEV-0241,AG-13-R9332,AG-13,2026-09,taller,2026-09-08,18:00-18:50,Falta evidencia,Sin audio,0,,,20,anulado
+synthetic,DEV-0242,AG-13-R8293,AG-13,2026-10,taller,2026-10-25,15:30-16:20,Inconsistencia,Narrativa no coincide con el puntaje de P12,,,,20,reenviado y aprobado
+synthetic,DEV-0243,AG-13-R7009,AG-13,2026-10,competencia,2026-10-05,15:30-16:20,Falta evidencia,Audio cortado,,,,,reenviado y aprobado
+synthetic,DEV-0244,AG-13-R6233,AG-13,2026-11,test drive,2026-11-07,10:00-10:40,Otro,,,,,35,reenviado y aprobado
+synthetic,DEV-0245,AG-13-R4500,AG-13,2026-11,salon,2026-11-09,15:30-16:20,Falta evidencia,Sin audio,0,,,12,reenviado y aprobado
+synthetic,DEV-0246,AG-13-R6662,AG-13,2026-09,salon,2026-09-18,15:30-16:20,Falta evidencia,"Audio de 14 min, la visita es de salon",14,,,12,reenviado y aprobado
+synthetic,DEV-0247,AG-13-R2104,AG-13,2026-11,taller,2026-11-08,10:00-10:40,Fotos,La foto de la OR es del mostrador,,sí,,20,reenviado y aprobado
+synthetic,DEV-0248,AG-13-R4803,AG-13,2026-09,competencia,2026-09-26,15:30-16:20,Inconsistencia,Bonificación vigente mal evaluada,,,,,reenviado y aprobado
+synthetic,DEV-0249,AG-13-R6795,AG-13,2026-10,competencia,2026-10-23,10:00-10:40,Inconsistencia,Bonificación vigente mal evaluada,,,,,sin cambios
+synthetic,DEV-0250,AG-13-R8623,AG-13,2026-11,salon,2026-11-21,18:00-18:50,Inconsistencia,Narrativa no coincide con el puntaje de P12,,,,12,reenviado y aprobado
+synthetic,DEV-0251,AG-13-R7087,AG-13,2026-11,taller,2026-11-13,18:00-18:50,Falta evidencia,Sin audio,0,,,20,reenviado y devuelto de nuevo (otro motivo)
+synthetic,DEV-0252,AG-13-R8330,AG-13,2026-10,salon,2026-10-02,10:00-10:40,Inconsistencia,Narrativa no coincide con el puntaje de P12,,,,12,sin cambios
+synthetic,DEV-0253,AG-13-R6078,AG-13,2026-11,competencia,2026-11-19,18:00-18:50,Falta evidencia,Sin audio,0,,,,reenviado y aprobado
+synthetic,DEV-0254,AG-13-R8013,AG-13,2026-11,taller,2026-11-27,18:00-18:50,,ver comentario,,,,20,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0255,AG-13-R9208,AG-13,2026-09,taller,2026-09-18,15:30-16:20,Otro,,,,,20,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0256,AG-13-R5893,AG-13,2026-11,salon,2026-11-10,15:30-16:20,Fotos,Faltan 3 fotos obligatorias,,,,12,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0257,AG-13-R1768,AG-13,2026-09,taller,2026-09-27,18:00-18:50,Falta evidencia,Sin audio,0,,,20,anulado
+synthetic,DEV-0258,AG-13-R3343,AG-13,2026-10,salon,2026-10-06,18:00-18:50,Fotos,Fotos del salón sin fecha,,no,,12,sin cambios
+synthetic,DEV-0259,AG-13-R3112,AG-13,2026-09,salon,2026-09-14,15:30-16:20,Falta evidencia,Se corta el audio justo en la parte del presupuesto,18,,,12,anulado
+synthetic,DEV-0260,AG-13-R7009,AG-13,2026-10,competencia,2026-10-14,18:00-18:50,Falta evidencia,Audio cortado,,,,,reenviado y aprobado
+synthetic,DEV-0261,AG-13-R9208,AG-13,2026-09,taller,2026-09-25,15:30-16:20,,,,,,20,reenviado y aprobado
+synthetic,DEV-0262,AG-13-R2184,AG-13,2026-10,test drive,2026-10-19,15:30-16:20,Falta evidencia,Audio cortado,,,,35,reenviado y aprobado
+synthetic,DEV-0263,AG-13-R1036,AG-13,2026-10,salon,2026-10-23,15:30-16:20,Fotos,Faltan 1 fotos obligatorias,,,,12,reenviado y devuelto de nuevo (otro motivo)
+synthetic,DEV-0264,AG-13-R9213,AG-13,2026-10,competencia,2026-10-20,10:00-10:40,Fotos,Falta la foto de la orden de reparación,,,,,reenviado y aprobado
+synthetic,DEV-0265,AG-13-R6960,AG-13,2026-11,competencia,2026-11-01,10:00-10:40,Falta evidencia,"Audio de 13 min, la visita es de competencia",13,,,,reenviado y aprobado
+synthetic,DEV-0266,AG-13-R3658,AG-13,2026-10,taller,2026-10-23,10:00-10:40,Fotos,La foto de la OR es del mostrador,,sí,,20,sin cambios
+synthetic,DEV-0267,AG-13-R1413,AG-13,2026-09,taller,2026-09-08,15:30-16:20,Fotos,Faltan 3 fotos obligatorias,,,,20,anulado
+synthetic,DEV-0268,AG-13-R9213,AG-13,2026-10,competencia,2026-10-21,18:00-18:50,Fotos,Falta la foto del tablero de precios,,,,,reenviado y devuelto de nuevo (otro motivo)
+synthetic,DEV-0269,AG-13-R5878,AG-13,2026-11,test drive,2026-11-27,10:00-10:40,Otro,ver comentario,,,,35,sin cambios
+synthetic,DEV-0270,AG-13-R8189,AG-13,2026-09,test drive,2026-09-12,10:00-10:40,Otro,,,,,35,reenviado y aprobado
+synthetic,DEV-0271,AG-13-R3363,AG-13,2026-10,test drive,2026-10-19,18:00-18:50,Fotos,Foto de la fachada sin fecha ni hora,,no,,35,anulado
+synthetic,DEV-0272,AG-13-R1871,AG-13,2026-10,taller,2026-10-19,15:30-16:20,Fotos,"Foto borrosa, no se lee la patente",,sí,,20,anulado
+synthetic,DEV-0273,AG-13-R4184,AG-13,2026-11,test drive,2026-11-08,18:00-18:50,Inconsistencia,Dice que no le ofrecieron financiación y puso que sí,,,,35,reenviado y aprobado
+synthetic,DEV-0274,AG-13-R5222,AG-13,2026-11,test drive,2026-11-09,15:30-16:20,Falta evidencia,Audio cortado,,,,35,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0275,AG-13-R3002,AG-13,2026-09,taller,2026-09-14,15:30-16:20,Fotos,La foto de la OR es del mostrador,,sí,,20,reenviado y aprobado
+synthetic,DEV-0276,AG-14-R9610,AG-14,2026-11,salon,2026-11-16,15:30-16:20,Fotos,Faltan 2 fotos obligatorias,,,,,reenviado y aprobado
+synthetic,DEV-0277,AG-14-R9803,AG-14,2026-11,test drive,2026-11-19,15:30-16:20,Falta evidencia,Se corta el audio justo en la parte del presupuesto,24,,,,reenviado y aprobado
+synthetic,DEV-0278,AG-14-R9803,AG-14,2026-11,test drive,2026-11-16,15:30-16:20,Falta evidencia,Se corta el audio justo en la parte del presupuesto,24,,,,reenviado y aprobado
+synthetic,DEV-0279,AG-14-R5064,AG-14,2026-11,test drive,2026-11-14,10:00-10:40,Fotos,Falta la foto del lavadero,,,,,anulado
+synthetic,DEV-0280,AG-14-R3106,AG-14,2026-11,salon,2026-11-05,18:00-18:50,Falta evidencia,"Audio de 3 min, la visita es de salon",3,,,,reenviado y aprobado
+synthetic,DEV-0281,AG-14-R5285,AG-14,2026-10,salon,2026-10-11,10:00-10:40,Inconsistencia,Narrativa contradice P14 y además falta audio,,,,,reenviado y aprobado
+synthetic,DEV-0282,AG-14-R6337,AG-14,2026-09,competencia,2026-09-12,10:00-10:40,Inconsistencia,Narrativa no coincide con el puntaje de P12,,,,,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0283,AG-14-R6264,AG-14,2026-11,test drive,2026-11-04,10:00-10:40,Inconsistencia,Narrativa no coincide con el puntaje de P12,,,,,reenviado y aprobado
+synthetic,DEV-0284,AG-14-R7908,AG-14,2026-10,salon,2026-10-06,18:00-18:50,Fotos,Faltan 2 fotos obligatorias,,,,,reenviado y aprobado
+synthetic,DEV-0285,AG-14-R5736,AG-14,2026-10,competencia,2026-10-11,10:00-10:40,Inconsistencia,Dice que no le ofrecieron financiación y puso que sí,,,,,reenviado y aprobado
+synthetic,DEV-0286,AG-14-R5824,AG-14,2026-10,salon,2026-10-16,10:00-10:40,Inconsistencia,Narrativa contradice P14 y además falta audio,,,,,reenviado y aprobado
+synthetic,DEV-0287,AG-14-R8140,AG-14,2026-10,test drive,2026-10-05,15:30-16:20,Fotos,Foto de la fachada sin fecha ni hora,,no,,,anulado
+synthetic,DEV-0288,AG-14-R4612,AG-14,2026-10,test drive,2026-10-28,10:00-10:40,Falta evidencia,Se corta el audio justo en la parte del presupuesto,33,,,,reenviado y aprobado
+synthetic,DEV-0289,AG-14-R1984,AG-14,2026-10,salon,2026-10-04,15:30-16:20,Falta evidencia,Se corta el audio justo en la parte del presupuesto,26,,,,reenviado y aprobado
+synthetic,DEV-0290,AG-14-R2727,AG-14,2026-10,competencia,2026-10-03,18:00-18:50,,Devuelto,,,,,reenviado y aprobado
+synthetic,DEV-0291,AG-14-R9209,AG-14,2026-10,salon,2026-10-28,10:00-10:40,Fotos,La foto de la OR es del mostrador,,sí,,,reenviado y aprobado
+synthetic,DEV-0292,AG-14-R2837,AG-14,2026-09,taller,2026-09-23,10:00-10:40,Falta evidencia,Audio cortado,,,,,anulado
+synthetic,DEV-0293,AG-14-R6030,AG-14,2026-11,salon,2026-11-18,15:30-16:20,Fotos,"Fotos sin datos, pasadas por WhatsApp",,no,,,reenviado y aprobado
+synthetic,DEV-0294,AG-14-R5064,AG-14,2026-11,test drive,2026-11-08,18:00-18:50,Fotos,Falta la foto del tablero de precios,,,,,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0295,AG-14-R7427,AG-14,2026-10,competencia,2026-10-22,10:00-10:40,Otro,Devuelto,,,,,sin cambios
+synthetic,DEV-0296,AG-14-R6078,AG-14,2026-11,salon,2026-11-09,15:30-16:20,Falta evidencia,Se corta el audio justo en la parte del presupuesto,24,,,,reenviado y aprobado
+synthetic,DEV-0297,AG-14-R6827,AG-14,2026-10,salon,2026-10-15,10:00-10:40,Fotos,La foto de la OR es del mostrador,,sí,,,sin cambios
+synthetic,DEV-0298,AG-14-R6207,AG-14,2026-10,taller,2026-10-05,23:40-00:30,Fotos,Foto con fecha del día siguiente,,sí,"día siguiente, 00:10",,reenviado y aprobado
+synthetic,DEV-0299,AG-14-R3179,AG-14,2026-09,taller,2026-09-28,10:00-10:40,Inconsistencia,Narrativa no coincide con el puntaje de P12,,,,,reenviado y aprobado
+synthetic,DEV-0300,AG-14-R5883,AG-14,2026-10,test drive,2026-10-24,10:00-10:40,Inconsistencia,Narrativa contradice P14 y además falta audio,,,,,reenviado y devuelto de nuevo (otro motivo)
+synthetic,DEV-0301,AG-14-R3967,AG-14,2026-10,salon,2026-10-08,10:00-10:40,Fotos,"Foto borrosa, no se lee la patente",,sí,,,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0302,AG-14-R4015,AG-14,2026-11,salon,2026-11-03,10:00-10:40,Falta evidencia,Sin audio,0,,,,anulado
+synthetic,DEV-0303,AG-14-R7613,AG-14,2026-10,salon,2026-10-26,15:30-16:20,Falta evidencia,"Audio de 11 min, la visita es de salon",11,,,,sin cambios
+synthetic,DEV-0304,AG-14-R4095,AG-14,2026-10,salon,2026-10-21,15:30-16:20,Falta evidencia,Audio cortado,,,,,reenviado y aprobado
+synthetic,DEV-0305,AG-14-R8418,AG-14,2026-11,test drive,2026-11-08,18:00-18:50,Inconsistencia,Puntaje de saludo mal; faltan fotos del salón,,,,,reenviado y aprobado
+synthetic,DEV-0306,AG-14-R4095,AG-14,2026-10,salon,2026-10-19,15:30-16:20,Falta evidencia,Audio cortado,,,,,reenviado y aprobado
+synthetic,DEV-0307,AG-14-R8964,AG-14,2026-10,test drive,2026-10-21,10:00-10:40,Fotos,Faltan 3 fotos obligatorias,,,,,anulado
+synthetic,DEV-0308,AG-14-R8827,AG-14,2026-10,test drive,2026-10-02,18:00-18:50,Fotos,Foto de la fachada sin fecha ni hora,,no,,,reenviado y aprobado
+synthetic,DEV-0309,AG-14-R1964,AG-14,2026-09,taller,2026-09-27,18:00-18:50,Inconsistencia,Puntaje de saludo mal; faltan fotos del salón,,,,,anulado
+synthetic,DEV-0310,AG-14-R1544,AG-14,2026-11,salon,2026-11-15,18:00-18:50,Otro,ver comentario,,,,,reenviado y aprobado
+synthetic,DEV-0311,AG-14-R8668,AG-14,2026-11,competencia,2026-11-18,10:00-10:40,Falta evidencia,Sin audio,0,,,,reenviado y aprobado
+synthetic,DEV-0312,AG-14-R6616,AG-14,2026-09,salon,2026-09-24,18:00-18:50,Falta evidencia,Audio cortado,,,,,reenviado y aprobado
+synthetic,DEV-0313,AG-14-R7092,AG-14,2026-10,salon,2026-10-09,15:30-16:20,Falta evidencia,"Audio de 5 min, la visita es de salon",5,,,,reenviado y aprobado
+synthetic,DEV-0314,AG-14-R9107,AG-14,2026-11,taller,2026-11-19,10:00-10:40,Fotos,"Fotos sin datos, pasadas por WhatsApp",,no,,,reenviado y devuelto de nuevo (otro motivo)
+synthetic,DEV-0315,AG-14-R2118,AG-14,2026-10,salon,2026-10-07,10:00-10:40,Fotos,"Fotos sin datos, pasadas por WhatsApp",,no,,,anulado
+synthetic,DEV-0316,AG-14-R5371,AG-14,2026-11,test drive,2026-11-04,10:00-10:40,Inconsistencia,Bonificación vigente mal evaluada,,,,,reenviado y aprobado
+synthetic,DEV-0317,AG-14-R8870,AG-14,2026-09,test drive,2026-09-12,10:00-10:40,Falta evidencia,Se corta el audio justo en la parte del presupuesto,24,,,,reenviado y aprobado
+synthetic,DEV-0318,AG-14-R1778,AG-14,2026-10,taller,2026-10-17,15:30-16:20,,Devuelto,,,,,reenviado y aprobado
+synthetic,DEV-0319,AG-14-R5371,AG-14,2026-11,test drive,2026-11-12,15:30-16:20,Inconsistencia,Narrativa no coincide con el puntaje de P12,,,,,reenviado y aprobado
+synthetic,DEV-0320,AG-14-R8828,AG-14,2026-09,salon,2026-09-03,10:00-10:40,Fotos,La foto es de otra sucursal,,sí,,,reenviado y aprobado
+synthetic,DEV-0321,AG-14-R8893,AG-14,2026-11,taller,2026-11-21,15:30-16:20,Falta evidencia,Audio cortado,,,,,reenviado y aprobado
+synthetic,DEV-0322,AG-14-R7455,AG-14,2026-10,test drive,2026-10-23,10:00-10:40,Falta evidencia,Se corta el audio justo en la parte del presupuesto,32,,,,reenviado y aprobado
+synthetic,DEV-0323,AG-14-R6321,AG-14,2026-09,salon,2026-09-27,10:00-10:40,Fotos,Falta la foto del tablero de precios,,,,,reenviado y devuelto de nuevo (otro motivo)
+synthetic,DEV-0324,AG-14-R7963,AG-14,2026-10,salon,2026-10-24,10:00-10:40,Inconsistencia,Dice que no le ofrecieron financiación y puso que sí,,,,,reenviado y aprobado
+synthetic,DEV-0325,AG-14-R3381,AG-14,2026-11,test drive,2026-11-16,10:00-10:40,Fotos,La foto tiene otra fecha que la visita,,sí,2026-10-17,,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0326,AG-14-R3883,AG-14,2026-10,test drive,2026-10-03,10:00-10:40,Inconsistencia,Bonificación vigente mal evaluada,,,,,reenviado y aprobado
+synthetic,DEV-0327,AG-14-R1020,AG-14,2026-09,test drive,2026-09-21,18:00-18:50,Otro,Devuelto,,,,,sin cambios
+synthetic,DEV-0328,AG-14-R3530,AG-14,2026-10,taller,2026-10-19,18:00-18:50,Falta evidencia,"Audio de 8 min, la visita es de taller",8,,,,reenviado y aprobado
+synthetic,DEV-0329,AG-14-R4873,AG-14,2026-10,competencia,2026-10-15,18:00-18:50,Fotos,Faltan 1 fotos obligatorias,,,,,anulado
+synthetic,DEV-0330,AG-14-R2140,AG-14,2026-09,taller,2026-09-17,18:00-18:50,Falta evidencia,Audio cortado,,,,,reenviado y aprobado
+synthetic,DEV-0331,AG-14-R8222,AG-14,2026-09,competencia,2026-09-21,10:00-10:40,Inconsistencia,Dice que no le ofrecieron financiación y puso que sí,,,,,reenviado y aprobado
+synthetic,DEV-0332,AG-14-R9049,AG-14,2026-09,salon,2026-09-04,10:00-10:40,Fotos,Faltan 2 fotos obligatorias,,,,,anulado
+synthetic,DEV-0333,AG-14-R5736,AG-14,2026-10,competencia,2026-10-07,15:30-16:20,Inconsistencia,Dice que no le ofrecieron financiación y puso que sí,,,,,sin cambios
+synthetic,DEV-0334,AG-14-R3144,AG-14,2026-10,salon,2026-10-26,15:30-16:20,Inconsistencia,Narrativa no coincide con el puntaje de P12,,,,,reenviado y aprobado
+synthetic,DEV-0335,AG-14-R9407,AG-14,2026-09,test drive,2026-09-19,18:00-18:50,Falta evidencia,"Audio de 9 min, la visita es de test drive",9,,,,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0336,AG-14-R5073,AG-14,2026-10,taller,2026-10-10,10:00-10:40,Inconsistencia,Narrativa no coincide con el puntaje de P12,,,,,reenviado y aprobado
+synthetic,DEV-0337,AG-14-R1912,AG-14,2026-09,taller,2026-09-01,15:30-16:20,Inconsistencia,Dice que no le ofrecieron financiación y puso que sí,,,,,reenviado y aprobado
+synthetic,DEV-0338,AG-14-R8442,AG-14,2026-09,salon,2026-09-08,18:00-18:50,Fotos,Faltan 1 fotos obligatorias,,,,,sin cambios
+synthetic,DEV-0339,AG-14-R9522,AG-14,2026-11,taller,2026-11-07,10:00-10:40,Fotos,La foto de la OR es del mostrador,,sí,,,reenviado y aprobado
+synthetic,DEV-0340,AG-14-R4934,AG-14,2026-09,test drive,2026-09-07,18:00-18:50,Falta evidencia,Audio cortado,,,,,anulado
+synthetic,DEV-0341,AG-14-R5071,AG-14,2026-09,salon,2026-09-27,15:30-16:20,Otro,,,,,,reenviado y aprobado
+synthetic,DEV-0342,AG-14-R5445,AG-14,2026-09,competencia,2026-09-15,10:00-10:40,Inconsistencia,Bonificación vigente mal evaluada,,,,,sin cambios
+synthetic,DEV-0343,AG-14-R6123,AG-14,2026-11,taller,2026-11-07,18:00-18:50,Falta evidencia,"Audio de 14 min, la visita es de taller",14,,,,sin cambios
+synthetic,DEV-0344,AG-14-R3991,AG-14,2026-10,taller,2026-10-27,18:00-18:50,Inconsistencia,Narrativa contradice P14 y además falta audio,,,,,reenviado y aprobado
+synthetic,DEV-0345,AG-14-R9022,AG-14,2026-10,test drive,2026-10-15,18:00-18:50,Fotos,Falta la foto de la tarjeta del vendedor,,,,,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0346,AG-15-R3147,AG-15,2026-10,salon,2026-10-24,10:00-10:40,Fotos,"Fotos sin datos, pasadas por WhatsApp",,no,,15,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0347,AG-15-R3147,AG-15,2026-10,salon,2026-10-24,18:00-18:50,Fotos,"Fotos sin datos, pasadas por WhatsApp",,no,,15,reenviado y aprobado
+synthetic,DEV-0348,AG-15-R9423,AG-15,2026-10,salon,2026-10-18,10:00-10:40,Falta evidencia,Audio cortado,,,,15,sin cambios
+synthetic,DEV-0349,AG-15-R3222,AG-15,2026-09,competencia,2026-09-22,10:00-10:40,Falta evidencia,Se corta el audio justo en la parte del presupuesto,24,,,12,sin cambios
+synthetic,DEV-0350,AG-15-R5355,AG-15,2026-11,salon,2026-11-14,10:00-10:40,Fotos,La foto de la OR es del mostrador,,sí,,15,reenviado y aprobado
+synthetic,DEV-0351,AG-15-R6424,AG-15,2026-09,test drive,2026-09-09,10:00-10:40,Inconsistencia,Narrativa contradice P14 y además falta audio,,,,25,reenviado y aprobado
+synthetic,DEV-0352,AG-15-R2504,AG-15,2026-09,salon,2026-09-17,18:00-18:50,Fotos,"Fotos sin datos, pasadas por WhatsApp",,no,,15,reenviado y aprobado
+synthetic,DEV-0353,AG-15-R6337,AG-15,2026-11,taller,2026-11-10,15:30-16:20,Fotos,Falta la foto de la orden de reparación,,,,20,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0354,AG-15-R6081,AG-15,2026-11,salon,2026-11-09,10:00-10:40,Fotos,La foto es de otra sucursal,,sí,,15,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0355,AG-15-R1524,AG-15,2026-11,salon,2026-11-18,15:30-16:20,Fotos,"Foto borrosa, no se lee la patente",,sí,,15,reenviado y aprobado
+synthetic,DEV-0356,AG-15-R3478,AG-15,2026-11,test drive,2026-11-11,18:00-18:50,Falta evidencia,Se corta el audio justo en la parte del presupuesto,32,,,25,reenviado y aprobado
+synthetic,DEV-0357,AG-15-R4965,AG-15,2026-09,competencia,2026-09-20,15:30-16:20,Falta evidencia,"Audio de 10 min, la visita es de competencia",10,,,12,reenviado y aprobado
+synthetic,DEV-0358,AG-15-R8254,AG-15,2026-11,competencia,2026-11-22,15:30-16:20,Falta evidencia,Sin audio,0,,,12,reenviado y aprobado
+synthetic,DEV-0359,AG-15-R1787,AG-15,2026-09,test drive,2026-09-28,15:30-16:20,Inconsistencia,Narrativa contradice P14 y además falta audio,,,,25,reenviado y aprobado
+synthetic,DEV-0360,AG-15-R4225,AG-15,2026-10,test drive,2026-10-03,15:30-16:20,Falta evidencia,"Audio de 2 min, la visita es de test drive",2,,,25,anulado
+synthetic,DEV-0361,AG-15-R7535,AG-15,2026-09,test drive,2026-09-12,18:00-18:50,Inconsistencia,Bonificación vigente mal evaluada,,,,25,reenviado y aprobado
+synthetic,DEV-0362,AG-15-R9244,AG-15,2026-10,salon,2026-10-19,18:00-18:50,Fotos,La foto es de otra sucursal,,sí,,15,reenviado y aprobado
+synthetic,DEV-0363,AG-15-R1524,AG-15,2026-10,test drive,2026-10-01,15:30-16:20,Fotos,Falta la foto del tablero de precios,,,,25,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0364,AG-15-R7336,AG-15,2026-10,salon,2026-10-23,10:00-10:40,Fotos,La foto de la OR es del mostrador,,sí,,15,anulado
+synthetic,DEV-0365,AG-15-R6424,AG-15,2026-09,test drive,2026-09-25,18:00-18:50,Inconsistencia,Narrativa contradice P14 y además falta audio,,,,25,reenviado y devuelto de nuevo (otro motivo)
+synthetic,DEV-0366,AG-15-R8170,AG-15,2026-09,test drive,2026-09-11,15:30-16:20,Inconsistencia,Puntaje de saludo mal; faltan fotos del salón,,,,25,anulado
+synthetic,DEV-0367,AG-15-R6033,AG-15,2026-09,taller,2026-09-05,10:00-10:40,Falta evidencia,Sin audio,0,,,20,reenviado y aprobado
+synthetic,DEV-0368,AG-15-R3147,AG-15,2026-10,salon,2026-10-03,10:00-10:40,Fotos,"Fotos sin datos, pasadas por WhatsApp",,no,,15,reenviado y aprobado
+synthetic,DEV-0369,AG-15-R1308,AG-15,2026-10,test drive,2026-10-11,10:00-10:40,Inconsistencia,Bonificación vigente mal evaluada,,,,25,reenviado y aprobado
+synthetic,DEV-0370,AG-15-R4646,AG-15,2026-10,test drive,2026-10-28,18:00-18:50,Falta evidencia,"Audio de 9 min, la visita es de test drive",9,,,25,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0371,AG-15-R9126,AG-15,2026-10,taller,2026-10-18,15:30-16:20,Fotos,La foto tiene otra fecha que la visita,,sí,2026-11-26,20,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0372,AG-15-R7333,AG-15,2026-11,test drive,2026-11-03,15:30-16:20,Falta evidencia,"Audio de 8 min, la visita es de test drive",8,,,25,reenviado y aprobado
+synthetic,DEV-0373,AG-15-R3222,AG-15,2026-09,competencia,2026-09-12,10:00-10:40,Falta evidencia,Se corta el audio justo en la parte del presupuesto,15,,,12,reenviado y aprobado
+synthetic,DEV-0374,AG-15-R9294,AG-15,2026-11,salon,2026-11-28,10:00-10:40,Fotos,La foto de la OR es del mostrador,,sí,,15,reenviado y aprobado
+synthetic,DEV-0375,AG-15-R8766,AG-15,2026-11,salon,2026-11-01,15:30-16:20,,Devuelto,,,,15,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0376,AG-15-R1024,AG-15,2026-09,salon,2026-09-12,10:00-10:40,Fotos,Foto de la fachada sin fecha ni hora,,no,,15,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0377,AG-15-R4225,AG-15,2026-10,test drive,2026-10-24,10:00-10:40,Falta evidencia,"Audio de 5 min, la visita es de test drive",5,,,25,reenviado y aprobado
+synthetic,DEV-0378,AG-15-R7617,AG-15,2026-09,taller,2026-09-12,23:40-00:30,Fotos,Foto con fecha del día siguiente,,sí,"día siguiente, 00:10",20,anulado
+synthetic,DEV-0379,AG-15-R6808,AG-15,2026-10,competencia,2026-10-23,15:30-16:20,Falta evidencia,Se corta el audio justo en la parte del presupuesto,19,,,12,reenviado y aprobado
+synthetic,DEV-0380,AG-15-R1524,AG-15,2026-11,salon,2026-11-06,10:00-10:40,Fotos,"Foto borrosa, no se lee la patente",,sí,,15,reenviado y aprobado
+synthetic,DEV-0381,AG-15-R1265,AG-15,2026-09,taller,2026-09-21,18:00-18:50,Falta evidencia,Sin audio,0,,,20,reenviado y devuelto de nuevo (otro motivo)
+synthetic,DEV-0382,AG-15-R8523,AG-15,2026-11,taller,2026-11-05,18:00-18:50,Fotos,Fotos del salón sin fecha,,no,,20,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0383,AG-15-R1300,AG-15,2026-09,taller,2026-09-01,15:30-16:20,Falta evidencia,Sin audio,0,,,20,reenviado y aprobado
+synthetic,DEV-0384,AG-15-R1709,AG-15,2026-11,salon,2026-11-25,15:30-16:20,Inconsistencia,Narrativa no coincide con el puntaje de P12,,,,15,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0385,AG-15-R9074,AG-15,2026-09,salon,2026-09-03,18:00-18:50,Fotos,Foto de la fachada sin fecha ni hora,,no,,15,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0386,AG-15-R4646,AG-15,2026-10,test drive,2026-10-27,15:30-16:20,Falta evidencia,"Audio de 11 min, la visita es de test drive",11,,,25,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0387,AG-15-R4290,AG-15,2026-10,test drive,2026-10-15,18:00-18:50,Falta evidencia,"Audio de 12 min, la visita es de test drive",12,,,25,reenviado y devuelto de nuevo (otro motivo)
+synthetic,DEV-0388,AG-15-R3943,AG-15,2026-09,salon,2026-09-13,18:00-18:50,Inconsistencia,Narrativa no coincide con el puntaje de P12,,,,15,anulado
+synthetic,DEV-0389,AG-15-R4646,AG-15,2026-10,test drive,2026-10-24,15:30-16:20,Falta evidencia,"Audio de 14 min, la visita es de test drive",14,,,25,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0390,AG-15-R3203,AG-15,2026-11,competencia,2026-11-28,10:00-10:40,,Devuelto,,,,12,reenviado y aprobado
+synthetic,DEV-0391,AG-15-R1308,AG-15,2026-10,test drive,2026-10-03,18:00-18:50,Inconsistencia,Bonificación vigente mal evaluada,,,,25,sin cambios
+synthetic,DEV-0392,AG-15-R1334,AG-15,2026-11,taller,2026-11-18,18:00-18:50,Fotos,La foto de la OR es del mostrador,,sí,,20,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0393,AG-15-R2897,AG-15,2026-10,taller,2026-10-08,10:00-10:40,Falta evidencia,Se corta el audio justo en la parte del presupuesto,33,,,20,reenviado y aprobado
+synthetic,DEV-0394,AG-15-R2391,AG-15,2026-11,taller,2026-11-14,10:00-10:40,Falta evidencia,Sin audio,0,,,20,reenviado y aprobado
+synthetic,DEV-0395,AG-15-R7045,AG-15,2026-11,taller,2026-11-28,10:00-10:40,Fotos,Falta la foto de la orden de reparación,,,,20,reenviado y aprobado
+synthetic,DEV-0396,AG-15-R4685,AG-15,2026-09,salon,2026-09-24,10:00-10:40,Falta evidencia,Se corta el audio justo en la parte del presupuesto,17,,,15,reenviado y aprobado
+synthetic,DEV-0397,AG-15-R1810,AG-15,2026-10,test drive,2026-10-10,10:00-10:40,Otro,,,,,25,anulado
+synthetic,DEV-0398,AG-15-R4646,AG-15,2026-10,test drive,2026-10-11,15:30-16:20,Falta evidencia,"Audio de 11 min, la visita es de test drive",11,,,25,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0399,AG-15-R4413,AG-15,2026-09,salon,2026-09-20,18:00-18:50,Falta evidencia,Audio cortado,,,,15,anulado
+synthetic,DEV-0400,AG-15-R3458,AG-15,2026-10,test drive,2026-10-08,10:00-10:40,Otro,,,,,25,reenviado y aprobado
+synthetic,DEV-0401,AG-16-R6154,AG-16,2026-09,test drive,2026-09-20,18:00-18:50,Inconsistencia,Puntaje de saludo mal; faltan fotos del salón,,,,30,reenviado y aprobado
+synthetic,DEV-0402,AG-16-R5826,AG-16,2026-11,taller,2026-11-08,15:30-16:20,Falta evidencia,Sin audio,0,,,20,anulado
+synthetic,DEV-0403,AG-16-R8053,AG-16,2026-11,salon,2026-11-18,18:00-18:50,Falta evidencia,Sin audio,0,,,15,anulado
+synthetic,DEV-0404,AG-16-R2025,AG-16,2026-09,taller,2026-09-16,10:00-10:40,Fotos,Fotos del salón sin fecha,,no,,20,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0405,AG-16-R6154,AG-16,2026-09,test drive,2026-09-15,15:30-16:20,Inconsistencia,Puntaje de saludo mal; faltan fotos del salón,,,,30,reenviado y aprobado
+synthetic,DEV-0406,AG-16-R6540,AG-16,2026-10,salon,2026-10-22,18:00-18:50,Fotos,La foto es de otra sucursal,,sí,,15,reenviado y aprobado
+synthetic,DEV-0407,AG-16-R8053,AG-16,2026-11,salon,2026-11-18,15:30-16:20,Falta evidencia,Sin audio,0,,,15,anulado
+synthetic,DEV-0408,AG-16-R9717,AG-16,2026-09,test drive,2026-09-16,10:00-10:40,Inconsistencia,Narrativa no coincide con el puntaje de P12,,,,30,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0409,AG-16-R4318,AG-16,2026-10,salon,2026-10-23,15:30-16:20,Falta evidencia,"Audio de 10 min, la visita es de salon",10,,,15,anulado
+synthetic,DEV-0410,AG-16-R8201,AG-16,2026-09,salon,2026-09-18,18:00-18:50,Falta evidencia,Audio cortado,,,,15,reenviado y aprobado
+synthetic,DEV-0411,AG-16-R6154,AG-16,2026-09,test drive,2026-09-06,18:00-18:50,Inconsistencia,Puntaje de saludo mal; faltan fotos del salón,,,,30,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0412,AG-16-R4318,AG-16,2026-10,salon,2026-10-10,15:30-16:20,Falta evidencia,"Audio de 4 min, la visita es de salon",4,,,15,sin cambios
+synthetic,DEV-0413,AG-16-R1625,AG-16,2026-09,competencia,2026-09-24,18:00-18:50,Fotos,La foto es de otra sucursal,,sí,,15,reenviado y aprobado
+synthetic,DEV-0414,AG-16-R8969,AG-16,2026-10,salon,2026-10-19,15:30-16:20,Fotos,Foto de la fachada sin fecha ni hora,,no,,15,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0415,AG-16-R3840,AG-16,2026-11,competencia,2026-11-23,10:00-10:40,Fotos,Falta la foto de la tarjeta del vendedor,,,,15,sin cambios
+synthetic,DEV-0416,AG-16-R7730,AG-16,2026-11,test drive,2026-11-04,18:00-18:50,Falta evidencia,Audio cortado,,,,30,reenviado y aprobado
+synthetic,DEV-0417,AG-16-R9214,AG-16,2026-09,taller,2026-09-13,15:30-16:20,Falta evidencia,Sin audio,0,,,20,reenviado y aprobado
+synthetic,DEV-0418,AG-16-R3997,AG-16,2026-11,salon,2026-11-16,15:30-16:20,Fotos,La foto es de otra sucursal,,sí,,15,reenviado y aprobado
+synthetic,DEV-0419,AG-16-R8053,AG-16,2026-11,salon,2026-11-11,15:30-16:20,Falta evidencia,Sin audio,0,,,15,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0420,AG-16-R3666,AG-16,2026-11,salon,2026-11-14,15:30-16:20,Fotos,Faltan 3 fotos obligatorias,,,,15,reenviado y aprobado
+synthetic,DEV-0421,AG-16-R4997,AG-16,2026-10,salon,2026-10-04,18:00-18:50,Fotos,Fotos del salón sin fecha,,no,,15,sin cambios
+synthetic,DEV-0422,AG-16-R1282,AG-16,2026-11,taller,2026-11-12,18:00-18:50,Falta evidencia,Se corta el audio justo en la parte del presupuesto,32,,,20,reenviado y aprobado
+synthetic,DEV-0423,AG-16-R1723,AG-16,2026-09,salon,2026-09-18,10:00-10:40,Otro,Devuelto,,,,15,reenviado y aprobado
+synthetic,DEV-0424,AG-16-R6493,AG-16,2026-09,salon,2026-09-15,10:00-10:40,Inconsistencia,Puntaje de saludo mal; faltan fotos del salón,,,,15,reenviado y aprobado
+synthetic,DEV-0425,AG-16-R3379,AG-16,2026-09,test drive,2026-09-06,10:00-10:40,Falta evidencia,Sin audio,0,,,30,reenviado y aprobado
+synthetic,DEV-0426,AG-16-R8143,AG-16,2026-09,test drive,2026-09-26,15:30-16:20,Inconsistencia,Dice que no le ofrecieron financiación y puso que sí,,,,30,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0427,AG-16-R5602,AG-16,2026-11,competencia,2026-11-17,10:00-10:40,Falta evidencia,"Audio de 12 min, la visita es de competencia",12,,,15,reenviado y aprobado
+synthetic,DEV-0428,AG-16-R3755,AG-16,2026-10,competencia,2026-10-19,10:00-10:40,Inconsistencia,Narrativa no coincide con el puntaje de P12,,,,15,reenviado y aprobado
+synthetic,DEV-0429,AG-16-R7373,AG-16,2026-09,test drive,2026-09-02,18:00-18:50,Inconsistencia,Narrativa no coincide con el puntaje de P12,,,,30,reenviado y aprobado
+synthetic,DEV-0430,AG-16-R9151,AG-16,2026-09,salon,2026-09-13,10:00-10:40,Inconsistencia,Dice que no le ofrecieron financiación y puso que sí,,,,15,sin cambios
+synthetic,DEV-0431,AG-16-R4047,AG-16,2026-11,salon,2026-11-03,10:00-10:40,Falta evidencia,Se corta el audio justo en la parte del presupuesto,27,,,15,reenviado y aprobado
+synthetic,DEV-0432,AG-16-R1625,AG-16,2026-09,competencia,2026-09-25,10:00-10:40,Fotos,"Foto borrosa, no se lee la patente",,sí,,15,reenviado y aprobado
+synthetic,DEV-0433,AG-16-R3840,AG-16,2026-11,competencia,2026-11-27,18:00-18:50,Fotos,Falta la foto de la orden de reparación,,,,15,reenviado y devuelto de nuevo (mismo motivo)
+synthetic,DEV-0434,AG-16-R3219,AG-16,2026-10,taller,2026-10-25,15:30-16:20,Fotos,Fotos del salón sin fecha,,no,,20,reenviado y aprobado
+synthetic,DEV-0435,AG-16-R2171,AG-16,2026-10,salon,2026-10-09,15:30-16:20,Falta evidencia,Se corta el audio justo en la parte del presupuesto,24,,,15,anulado
+synthetic,DEV-0436,AG-16-R7418,AG-16,2026-09,salon,2026-09-11,10:00-10:40,Fotos,Falta la foto de la orden de reparación,,,,15,reenviado y aprobado
+synthetic,DEV-0437,AG-16-R7893,AG-16,2026-10,taller,2026-10-13,18:00-18:50,,,,,,20,sin cambios
+synthetic,DEV-0438,AG-16-R4341,AG-16,2026-10,taller,2026-10-15,10:00-10:40,Fotos,La foto tiene otra fecha que la visita,,sí,2026-11-10,20,reenviado y aprobado
+synthetic,DEV-0439,AG-16-R2809,AG-16,2026-11,taller,2026-11-16,15:30-16:20,Fotos,La foto es de otra sucursal,,sí,,20,anulado
+synthetic,DEV-0440,AG-16-R7373,AG-16,2026-09,test drive,2026-09-09,15:30-16:20,Inconsistencia,Narrativa no coincide con el puntaje de P12,,,,30,reenviado y devuelto de nuevo (mismo motivo)
