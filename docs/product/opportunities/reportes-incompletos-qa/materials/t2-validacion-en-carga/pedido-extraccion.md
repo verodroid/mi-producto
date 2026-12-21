@@ -22,12 +22,19 @@ haber detectado al enviar el reporte. No se construye nada; es una lectura de da
 | **qué pasó después**: reenviado y aprobado · reenviado y devuelto de nuevo (con su motivo) · anulado · sin cambios | calcular la señal (b) |
 
 **Campos por devolución (si existen, opcionales)**
-- duración del audio del reporte al momento de la devolución
+- duración del audio del reporte al momento de la devolución (si no se puede, avisar: también se usa para calibrar los mínimos)
 - si las fotos tenían fecha en sus metadatos, y cuál (fecha y hora)
 
 **Muestra:** si hay más de 300 devoluciones, mandar todas; el muestreo aleatorio
 lo hace la PM (ver la lectura del resultado). Formato: CSV, una fila por devolución,
 sin nombres de shoppers, vendedores ni concesionarios.
+
+**Pedido adicional: duración de los audios de reportes aprobados (obligatorio)**
+No es para T2: sirve para calibrar los mínimos de audio sugeridos de la spec.
+- Reportes aprobados sin devolución, de las mismas cuentas y olas.
+- Por reporte: id de reporte, agencia (id), tipo de visita, duración del audio en
+  minutos, y si hay más de un audio, la suma.
+- Con eso se calcula el percentil 10 de la duración por tipo de visita.
 
 **Reportes devueltos más de una vez:** mandar una fila por cada devolución, con
 el mismo id de reporte. No agrupar.

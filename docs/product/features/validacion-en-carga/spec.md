@@ -34,7 +34,9 @@ Como Rubén Olivera, quiero que la app me avise antes de enviar si el audio est�
 
 Criterios de aceptación:
 - [ ] Si el reporte no tiene audio, o el audio dura menos que el mínimo que la agencia definió para ese tipo de visita, la app no envía y muestra "Todavía no se envió. Está guardado en el celular. Falta: …", con cuánto dura el audio cargado y cuánto pide la visita.
-- [ ] Cada tipo de visita arranca con un mínimo de audio sugerido por la plataforma. La agencia lo puede cambiar o quitar. Si lo quita, la app solo controla que haya audio y que se pueda reproducir hasta el final (supuesto #16). *(a definir: los valores sugeridos, con agencias del segmento)*
+- [ ] Cada tipo de visita arranca con un mínimo de audio sugerido por la plataforma. La agencia lo puede cambiar o quitar. Si lo quita, la app solo controla que haya audio y que se pueda reproducir hasta el final (supuesto #16). Valores sugeridos de partida: test drive 20 min, taller 10 min, salón 10 min y competencia 10 min (ver abajo).
+
+  *Mínimos sugeridos de partida (2026-12-21).* Son bajos a propósito, cerca de la mitad de lo que dura la visita, para no frenar visitas cortas de verdad. Test drive, 20 min: la visita dura unos 40 (Luciana y Daniela, `real`). Taller, 10 min: Daniela aprobó un taller con 15 min de audio (`real`, un caso). Salón y competencia, 10 min: `assumption`, sin datos. Los audios cortados que se contaron se cortaban a los 2 minutos, así que con estos valores ya se frenan. Antes del nivel 1 se ajustan con la duración de los audios de reportes aprobados, por tipo de visita: el mínimo es el percentil 10. Si ese valor y el de partida no coinciden, se usa el más bajo.
 - [ ] El control funciona sin señal: el reporte queda guardado en el celular con el control hecho y se envía solo cuando vuelve la conexión.
 - [ ] Para reemplazar el audio, la app muestra solo los audios del celular grabados el día de la visita, con su duración, y Rubén elige uno sin entrar a carpetas ni volver a cargar el resto del reporte. *(a confirmar con tech: leer la fecha de los audios de la grabadora, junto con la #15)*
 - [ ] Borde: si la visita fue más corta, Rubén elige "la visita duró menos" y carga cuánto duró. Si el audio dura al menos eso, el reporte se envía marcado "visita corta declarada"; si dura menos, sigue frenado. *(a confirmar: margen entre la duración declarada y la del audio)*
@@ -123,6 +125,8 @@ Probado en: `docs/product/opportunities/reportes-incompletos-qa/solution-tests.m
 - Cambios después del ensayo sintético de T4 (2026-12-21): "volver a grabar" se reemplaza por la lista de audios del día de la visita; "Todavía no se envió" se ve mientras el reporte no sale; y el conteo por shopper suma las visitas cortas declaradas. Ningún test real cubría estas partes.
 - Cambios después del segundo panel, con quien paga (2026-12-21): los mínimos de audio arrancan sugeridos por la plataforma, la hipótesis suma una guarda sobre la aceptación de visitas y la funcionalidad se incluye en todos los planes. No invalidan ningún resultado. Para leer T2: los datos históricos solo tienen los mínimos que cada agencia configuró. En las agencias sin mínimos, T2 cuenta menos audios cortos como detectables de los que detectaría el producto con mínimos sugeridos.
 - Cambio respecto del archivo de soluciones: A1 decía "no deja enviar". Esta spec agrega una salida, "no tengo el original", para que el shopper pueda enviar con el faltante declarado. No invalida ningún resultado porque T2 no corrió, pero T2 debería leerse sabiendo que el bloqueo tiene esa salida.
+
+Métricas: `docs/product/features/validacion-en-carga/metrics.md` (nivel 1; nivel 2 en el anexo)
 
 ## Supuestos
 Registrados en `docs/product/overview.md`, que es el registro único.

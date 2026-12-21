@@ -42,8 +42,8 @@ Tomada sin cambios de la spec:
 - **Audiencia:** todas las agencias y sus shoppers; lectura sobre las agencias automotrices sin chequeo de campo.
 - **Duración:** una ola completa.
 - **Validación:**
-  - **Avanzar si** al menos la mitad de las fotos frenadas por falta de fecha se reemplazan por una con fecha, y la tasa de devolución por datos faltantes de esas agencias baja al menos un 30% contra la última ola antes del nivel 1.
-  - **Frenar si** menos de la mitad de las fotos frenadas se reemplazan: la versión a probar avisa al sacar o al elegir la foto, junto con la guía para shoppers de A3. También se frena si la baja de devoluciones es menor al 30%: en ese caso la hipótesis no se sostiene y se revisa la decisión de A1 en el archivo de soluciones.
+  - **Avanzar si** al menos la mitad de las fotos frenadas por falta de fecha se reemplazan por una con fecha, la tasa de devolución por datos faltantes de esas agencias baja al menos un 30% contra la última ola antes del nivel 1, y la aceptación de visitas no baja más de un 40% contra la ola anterior.
+  - **Frenar si** menos de la mitad de las fotos frenadas se reemplazan: la versión a probar avisa al sacar o al elegir la foto, junto con la guía para shoppers de A3. También se frena si la baja de devoluciones es menor al 30%: en ese caso la hipótesis no se sostiene y se revisa la decisión de A1 en el archivo de soluciones. Y se frena si la aceptación de visitas baja más de un 40%.
 
 ### Nivel 3 — La analista ve cuántas veces declaró cada shopper "no tengo el original"
 
@@ -74,7 +74,7 @@ Tomada sin cambios de la spec:
 |---|---|---|
 | Antes del nivel 1 | — | T2 pasa con datos reales (#13); T4, el test de usabilidad, pasa (#14); están definidos los mínimos de audio sugeridos (#16) |
 | Nivel 1 → 2 | Audio completo antes de enviar · Fotos obligatorias completas · Saber qué se pide y en qué estado está el reporte · Faltantes declarados (sin el conteo) | Al menos la mitad de los frenados se corrigen sin declarar "no tengo el original"; la aceptación de visitas no baja más de un 40%; el test técnico de metadatos de fotos de galería (#15) pasó |
-| Nivel 2 → 3 | Fotos con fecha y hora | Al menos la mitad de las fotos frenadas por falta de fecha se reemplazan; la devolución por datos faltantes baja al menos un 30% contra la ola anterior al nivel 1 (condición principal de la hipótesis) |
+| Nivel 2 → 3 | Fotos con fecha y hora | Al menos la mitad de las fotos frenadas por falta de fecha se reemplazan; la devolución por datos faltantes baja al menos un 30% contra la ola anterior al nivel 1 (condición principal de la hipótesis); la aceptación de visitas no baja más de un 40% |
 | Nivel 3 → 4 | Faltantes declarados: conteo por shopper | Las declaraciones del 10% de shoppers que más declaran bajan al menos un 30%; la mayoría de las analistas deja su planilla de shoppers a vigilar; los frenados con "no tengo el original" siguen debajo de la mitad |
 | Nivel 4 (se mantiene) | Fecha de la foto distinta de la fecha de la visita | Al menos el 20% de los reportes con foto marcada terminan devueltos, anulados o con la foto reemplazada, y la mayoría de las analistas usa el filtro |
 
@@ -93,7 +93,7 @@ Además, incremental supone que quien desarrolla mantiene el contexto entre una 
 - **T2 (#13), antes del nivel 1.** Es la condición para empezar. Si (a) no se cumple, el plan no arranca y se reabre A4. Si (a) se cumple y (b) no, el nivel 1 cambia a un aviso al grabar o al sacar la foto, en vez de un freno al enviar.
 - **Test de usabilidad con 5 shoppers (#14), antes del nivel 1.** Tiene que incluir una carga sin señal. Es el siguiente paso previsto en T2.
 - **Test técnico de metadatos de fotos de galería, sin conexión (#15), antes del nivel 2.**
-- **Valores de los mínimos sugeridos (#16), antes del nivel 1.** Se definen con agencias del segmento. Hoy no hay evidencia para fijarlos.
+- **Valores de los mínimos sugeridos (#16), antes del nivel 1.** Hay valores de partida en la spec (test drive 20 min; taller, salón y competencia 10 min). Antes del nivel 1 se ajustan con el percentil 10 de la duración de los audios de reportes aprobados por tipo de visita, de la misma extracción de T2, y se usa el valor más bajo.
 - **Retención (#9).** Cruzar la tasa de devolución con las bajas y los cambios a un plan menor. Ningún nivel lo prueba.
 - **A3 en paralelo (T1 y T3).** Si las agencias adoptan el chequeo manual, la funcionalidad compite con algo gratis, y su ventaja es no usar tiempo de campo.
 - **Privacidad.** El conteo por shopper es un dato sobre el desempeño de trabajadores freelance, y se ve solo dentro de cada agencia. Conviene una revisión legal antes del nivel 3.
