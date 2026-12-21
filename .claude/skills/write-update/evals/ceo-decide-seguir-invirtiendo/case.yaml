@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: ceo-decide-seguir-invirtiendo
+expected_outcome: |
+  Un update de no más de 250 palabras, en español, con las cuatro partes (qué creíamos, qué aprendimos, qué decidimos, qué pedimos). Distingue lo real (entrevistas, encuesta) de los ensayos con datos inventados, que no presenta como resultados. Dice que la creencia más riesgosa todavía no se probó con datos reales. El pedido es una decisión del CEO con fecha 15 de enero. Sin jerga interna sin explicar.

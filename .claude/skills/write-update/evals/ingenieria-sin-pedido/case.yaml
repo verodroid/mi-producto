@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: ingenieria-sin-pedido
+expected_outcome: |
+  Un update de no más de 250 palabras, en español, con las cuatro partes. Dice qué se construye primero (el control de audio y de fotos faltantes, con los estados del reporte) y qué todavía depende de pruebas pendientes, incluida la factibilidad de leer fechas de fotos y audios. En 'qué pedimos' dice explícitamente que no se pide nada. No inventa fechas ni resultados.

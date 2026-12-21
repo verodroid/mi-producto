@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: legal-conteo-por-shopper
+expected_outcome: |
+  Un update de no más de 120 palabras, en español, con las cuatro partes. Explica qué dato de las personas se registra, quién lo ve (solo las analistas de la agencia, no el shopper) y para qué. Pide una aprobación sin inventar una fecha: la deja marcada para completar. No usa jerga como 'nivel 3' o 'AARS' sin explicar.
