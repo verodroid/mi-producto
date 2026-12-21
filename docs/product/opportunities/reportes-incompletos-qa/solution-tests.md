@@ -2,7 +2,7 @@
 created: 2026-12-21 11:32
 opportunity: reportes-incompletos-qa
 solutions: docs/product/opportunities/reportes-incompletos-qa/solutions.md
-status: ready
+status: designed
 ---
 
 # Tests de solución para: Reportes incompletos que vuelven a QA una y otra vez
@@ -13,34 +13,46 @@ Se prueban dos alternativas: A3 (`guia-chequeo-campo`) y A1 (`validacion-en-carg
 
 ## T1. guia-chequeo-campo: guía mostrada con pedido de compromiso
 
-- **Test status:** ready
-- **Designed:** 2026-12-21
-- **Belief under test:** #12 [feature: guia-chequeo-campo] [value] "Al menos la mitad de las agencias automotrices sin chequeo de campo que reciben la guía la adoptan en su próxima ola, y su tasa de devolución por datos faltantes baja al menos un 30%." Este primer paso prueba solo la mitad de la adopción. La baja de devoluciones se prueba en el paso siguiente.
+- **Test status:** designed
+- **Designed:** 2026-12-21 (revisado el 2026-12-21 después del ensayo sintético)
+- **Belief under test:** #12 [feature: guia-chequeo-campo] [value] "Al menos la mitad de las agencias automotrices sin chequeo de campo que reciben la guía la adoptan en su próxima ola, y su tasa de devolución por datos faltantes baja al menos un 30%." Este paso prueba la adopción. La baja de devoluciones se prueba en T3.
 - **Risk:** [value]
 - **Test type:** prototype-shown
 - **What we do:**
-  1. Customer Success agenda una conversación de 30 minutos con el dueño o gerente de operaciones y el coordinador de campo de cada agencia.
-  2. Se muestra la guía de chequeo de campo (una página) y la guía para shoppers (una página).
-  3. Se cuenta el resultado en las agencias que ya lo hacen, sin nombrarlas: "unas dos horas de campo por ola, y dejaron de perseguir audios".
-  4. Se pide un compromiso concreto para su próxima ola: el nombre de la persona de campo que hará el chequeo, la fecha de cierre de la ola, y el acuerdo de mandar su conteo de devoluciones por datos faltantes de la última ola y de la próxima.
-  5. Si no se comprometen, se pregunta por qué y se registra el motivo textual.
-  6. El compromiso se confirma por escrito (mail o WhatsApp) dentro de los 5 días hábiles siguientes. Si no llega la confirmación, no cuenta.
-- **With whom:** de 4 a 6 agencias automotrices, sin chequeo de campo antes de QA (se confirma con una pregunta al agendar). Se reclutan por Customer Success, empezando por las que la plataforma muestra con más devoluciones. Mirada Sur y Vértice son candidatas por las entrevistas. Mínimo 4: con menos, el resultado es `inconclusive`.
+  1. Customer Success agenda una conversación de 30 minutos con el dueño o gerente de operaciones y con **la persona de campo que haría el chequeo**.
+  2. Se muestra la guía de chequeo de campo y la guía para shoppers.
+  3. Se cuenta el resultado en las agencias que ya lo hacen, sin nombrarlas.
+  4. Se pide un compromiso concreto para la próxima ola:
+     - la persona de campo que hará el chequeo;
+     - **que cada reporte se chequee dentro de las 24 horas de cargado;**
+     - la fecha de cierre de la ola;
+     - el acuerdo de compartir el conteo de devoluciones.
+  5. Si no se comprometen, o se comprometen a otra frecuencia, se pregunta por qué y se registra el motivo textual.
+  6. El compromiso se confirma por escrito dentro de los 5 días hábiles siguientes.
+- **With whom:** de 4 a 6 agencias automotrices sin chequeo de campo antes de QA (se confirma al agendar), reclutadas por Customer Success. Mínimo 4; con menos, el resultado es `inconclusive`.
 - **Material needed:**
-  - Guía de chequeo de campo de una página, armada a partir del proceso que describieron las entrevistas: audio presente y con la duración esperada, fotos con fecha y en la cantidad que pide la marca, y datos de la visita completos.
-  - Guía para shoppers de una página: por qué se devuelve cada cosa, y que no pasen las fotos por WhatsApp porque se borran los metadatos.
-  - Guion de la conversación, con el pedido de compromiso textual.
-  - Planilla de registro por agencia: se comprometió sí o no, persona y fecha, confirmación escrita sí o no, motivo si no se comprometió, y quién estaba en la conversación.
-  - Queda afuera a propósito: cualquier pantalla o mockup de software, precios, y cualquier mención de A1 o de otra alternativa. Tampoco se nombra a ninguna agencia entrevistada.
-- **Material:** [materials/t1-guia-chequeo-campo/](materials/t1-guia-chequeo-campo/): guía de chequeo de campo, guía para shoppers, guion de la conversación, mensajes (agendar y confirmación) y planilla de registro
+  - **Guía de chequeo de campo**, con lo que ya tenía más:
+    - chequear dentro de las 24 horas de la carga, con el motivo: después el shopper ya borró los archivos;
+    - una tabla de tipos de visita que la agencia completa con los que usa (incluidos competencia y demostración en campo), con su mínimo de audio. Si la agencia no tiene un mínimo para un tipo, en ese tipo solo se controla que haya audio y que no se corte;
+    - una salida para lo que no se puede conseguir: después de 2 pedidos o 24 horas, el reporte pasa a QA marcado "faltante no recuperable" y decide la cuenta;
+    - cómo ver la fecha y la hora de una foto en la plataforma, con una captura que aporta producto.
+  - **Guía para shoppers**, con lo que ya tenía más: el teléfono en modo avión durante el test drive, y mandar las fotos como documento, no como foto.
+  - **Guion de la conversación**, con el pedido de 24 horas dicho textual.
+  - **Mensajes** para agendar y para confirmar, con las 24 horas en la confirmación.
+  - **Planilla de registro por agencia**, con lo que ya tenía más: frecuencia de chequeo ofrecida; si la persona que hará el chequeo estuvo en la conversación; fecha de la confirmación aunque llegue fuera de plazo; si la agencia tiene mínimos de audio definidos; cuánto tiempo de campo dice poder dar.
+  - Queda afuera a propósito: pantallas o mockups de software, precios, menciones de A1 o de otras alternativas, y nombres de agencias entrevistadas.
+- **Material:** [materials/t1-guia-chequeo-campo/](materials/t1-guia-chequeo-campo/) (versión anterior al ensayo; hay que rearmarla con /build-solution-test)
 - **Duration:** 1 semana de conversaciones, más 5 días hábiles para las confirmaciones.
-- **Signal and threshold:** cantidad de agencias con compromiso confirmado por escrito (persona, fecha y acuerdo de compartir el conteo). **Pasa si se compromete al menos la mitad** de las agencias que conversaron. "Nos parece útil" no cuenta.
+- **Signal and threshold:** cantidad de agencias con compromiso confirmado por escrito, dentro de plazo, con persona, **chequeo dentro de las 24 horas**, fecha y acuerdo de compartir el conteo. **Pasa si se compromete al menos la mitad** de las agencias que conversaron.
+  - No cuentan: un compromiso con otra frecuencia (queda "parcial") ni una confirmación fuera de plazo, aunque la agencia haga el chequeo.
 - **Decision rule:**
-  - continue si se compromete al menos la mitad.
+  - continue si se compromete al menos la mitad → T3.
   - change si se compromete menos de la mitad pero la mayoría de las que no se comprometen aceptan solo la guía para shoppers. Esa versión reducida necesita su propio test.
-  - discard si se compromete menos de la mitad. En ese caso, el motivo decide qué sigue: si la mayoría dice que le falta una herramienta para hacerlo (seguimiento, cola, registro), se reabre A2. Si la mayoría dice que a campo le falta tiempo, A2 tampoco lo resolvería y queda en espera.
+  - discard si se compromete menos de la mitad. El motivo decide qué sigue:
+    - falta una herramienta → se reabre A2;
+    - falta tiempo de campo, incluidos los compromisos "parciales" por frecuencia → A2 tampoco lo resolvería, y se refuerza A1, que no usa tiempo de campo.
 - **Expected provenance:** real
-- **Next step if it passes:** `concierge` en las agencias que se comprometieron, durante su próxima ola. Se mide la tasa de devolución por datos faltantes contra la ola anterior, con el umbral de la #12: bajar al menos un 30%.
+- **Next step if it passes:** T3.
 
 ## T2. validacion-en-carga: cuántas devoluciones se podían detectar al enviar
 
@@ -77,6 +89,45 @@ Se prueban dos alternativas: A3 (`guia-chequeo-campo`) y A1 (`validacion-en-carg
 - **Next step if it passes:**
   - Un `usability-test` con un prototipo de la carga con validaciones y 5 shoppers del segmento, que incluya una carga sin señal. Prueba el riesgo de que el shopper abandone la visita o la cargue mal.
   - Después, un `technical-test` de tech sobre los metadatos de fotos subidas desde la galería.
+
+## T3. guia-chequeo-campo: concierge de una ola
+
+- **Test status:** designed
+- **Designed:** 2026-12-21
+- **Belief under test:** #12 [feature: guia-chequeo-campo] [value], en su segunda mitad: "…y su tasa de devolución por datos faltantes baja al menos un 30%."
+- **Risk:** [value]
+- **Test type:** concierge
+- **What we do:**
+  1. **Solo corre si T1 pasa**, en las agencias cuyo compromiso contó para el umbral de T1.
+  2. Antes de la ola, Customer Success hace una puesta en marcha de 30 minutos con la persona de campo: completan juntos la tabla de tipos de visita y mínimos, y se revisa cómo ver la fecha de las fotos.
+  3. Durante la ola, campo aplica la guía y completa su registro diario. Customer Success hace un seguimiento semanal de 15 minutos, sin hacer el chequeo por la agencia.
+  4. Las devoluciones por datos faltantes, de la ola anterior y de la ola con la guía, se cuentan **con los datos de la plataforma**, con el mismo motivo de devolución para las dos olas. El conteo que manda la agencia se usa solo si la plataforma no lo tiene.
+  5. Al cierre se pregunta: "¿Lo van a seguir haciendo en la próxima ola?". Se registra sí o no y el motivo.
+- **With whom:** las agencias que contaron para T1. Mínimo 4; con menos, el resultado es `inconclusive`.
+- **Material needed:**
+  - Guion de la puesta en marcha y del seguimiento semanal.
+  - Registro diario de campo: reportes chequeados, fecha y hora de carga y de chequeo, qué faltaba, pedidos, resolución, faltantes no recuperables y tiempo de campo.
+  - Planilla por agencia:
+    - devoluciones por datos faltantes sobre el total, ola anterior y ola con la guía;
+    - porcentaje de reportes chequeados dentro de las 24 horas;
+    - tiempo de campo total;
+    - visitas anuladas o rehechas en las dos olas;
+    - días hábiles de atraso del cierre contra la ola anterior;
+    - "lo van a seguir haciendo" (sí o no, y motivo);
+    - provenance.
+  - Pedido a tech: conteo de devoluciones por motivo, por agencia, para las dos olas.
+  - Queda afuera a propósito: que Customer Success haga el chequeo, pantallas de software, y cualquier mención de A1.
+- **Material:**
+- **Duration:** una ola (de 2 a 4 semanas), más 1 semana para los conteos de la plataforma.
+- **Signal and threshold:** baja relativa de la tasa de devolución por datos faltantes, de la ola anterior a la ola con la guía. **Pasa si se cumplen las dos condiciones:**
+  - la baja sobre el total de las agencias es de al menos un 30%;
+  - al menos la mitad de las agencias baja un 30% o más.
+- **Decision rule:**
+  - continue si pasa y, en la mayoría de las agencias, la ola no cierra más de 2 días hábiles tarde ni hay más visitas anuladas o rehechas que en la ola anterior.
+  - change si pasa pero falla esa guarda (la guía baja devoluciones a costa de atrasar el cierre o rehacer visitas), o si la baja total es de al menos un 30% pero menos de la mitad de las agencias llega. En los dos casos se ajusta la guía según dónde falló (la salida para faltantes no recuperables, o la condición que distingue a las agencias que llegan), y la nueva versión necesita su propio test.
+  - discard si la baja total es menor al 30%. El registro diario dice si lo que quedó sin resolver se podía detectar al enviar, y ese dato pasa a T2 y A1.
+- **Expected provenance:** real
+- **Next step if it passes:** A3 no lleva spec, porque no es software. Customer Success la distribuye al resto del segmento y en la ola siguiente se mide si las agencias la siguen aplicando sin acompañamiento. Las faltas que siguen llegando a QA se usan para A1.
 
 ## Resultados
 

@@ -58,7 +58,7 @@ Qué cambiaría esta decisión:
 
 ## Para testear
 
-- **A3:** "Al menos la mitad de las agencias automotrices sin chequeo de campo que reciben la guía la adoptan en su próxima ola, y su tasa de devolución por datos faltantes baja al menos un 30%." Es la que la mata: si las agencias no adoptan un proceso gratis y probado, la guía no sirve, y el motivo dice qué tendría que resolver el software. Diseñado como T1 en [solution-tests](solution-tests.md).
+- **A3:** "Al menos la mitad de las agencias automotrices sin chequeo de campo que reciben la guía la adoptan en su próxima ola, y su tasa de devolución por datos faltantes baja al menos un 30%." Es la que la mata: si las agencias no adoptan un proceso gratis y probado, la guía no sirve, y el motivo dice qué tendría que resolver el software. Diseñado como T1 (adopción) y T3 (baja de devoluciones) en [solution-tests](solution-tests.md).
 - **A1:** "Al menos el 60% de las devoluciones por datos faltantes son de algo que se puede detectar al enviar el reporte (audio más corto de lo esperado, fotos sin metadatos o con otra fecha), y en esos casos el shopper todavía tiene el archivo original." Es la que la mata: si lo que falta no se puede detectar o ya se perdió, bloquear el envío no recupera nada y solo traba al shopper. Diseñado como T2 en [solution-tests](solution-tests.md).
 
 ## Propuesta de valor: guía del chequeo de campo (A3)
