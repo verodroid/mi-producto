@@ -15,7 +15,7 @@ fuentes:
 
 **Qué creíamos.** Que si la app del shopper no deja enviar un reporte sin el audio completo o sin las fotos obligatorias, las agencias automotrices reciben al menos un 30% menos de reportes incompletos. El objetivo de negocio es que renueven más: creemos que se van por fotos y audios que faltan o se pierden.
 
-**Qué aprendimos.** El problema es real: lo confirman 12 entrevistas con analistas y una encuesta a 26, orientativa por lo chica. En dos agencias, 31 de 140 reportes llegaron sin el audio completo y 18 de 120 fotos, sin fecha. Lo que falta saber:
+**Qué aprendimos.** El problema es real: lo confirman 12 entrevistas con analistas y una encuesta a 26, solo orientativa. En dos agencias, 31 de 140 reportes llegaron sin el audio completo y 18 de 120 fotos, sin fecha. Lo que falta saber:
 - si la solución funciona: no medimos con datos reales cuántas devoluciones se podían evitar al enviar, solo lo ensayamos con datos inventados;
 - si mueve la renovación: nadie revisó todavía por qué se fueron las agencias;
 - si la diferencia: no, nos pone a la par de Checker. Va en todos los planes, así que no trae ingresos directos.
