@@ -65,17 +65,17 @@ Se prueban dos alternativas: A3 (`guia-chequeo-campo`) y A1 (`validacion-en-carg
   1. **Condición previa:** tech confirma si la plataforma guarda el motivo o el comentario de cada devolución, y el reenvío posterior. Si no los guarda, se usan los Excel de devueltos de 2 o 3 agencias. Luciana y Daniela tienen uno con la columna "qué falta". Con eso baja el n, y se registra en el resultado.
   2. Se extraen las devoluciones de las últimas 3 olas de cuentas automotrices: una muestra aleatoria de hasta 300, de al menos 4 agencias. Mínimo 150 devoluciones; con menos, el resultado es `inconclusive`.
   3. Dos personas clasifican cada devolución por separado, con la clave de clasificación:
-     - **Detectable al enviar:** audio ausente o más corto que el mínimo del tipo de visita, foto sin metadatos, fecha de la foto distinta de la fecha de la visita, o faltan fotos obligatorias por cantidad.
+     - **Detectable al enviar:** audio ausente o más corto que el mínimo que esa agencia configuró para el tipo de visita, foto sin metadatos, fecha de la foto distinta de la fecha de la visita, o faltan fotos obligatorias por cantidad.
      - **No detectable:** foto incorrecta o de otro lugar, problema en la narrativa o el puntaje, u otro.
-  4. Si las dos personas coinciden en menos del 80% de los casos, se ajusta la clave y se reclasifica una vez. Si siguen sin coincidir, el resultado es `inconclusive`.
-  5. Para cada devolución detectable, se mira cómo terminó: reenviada y aprobada sin volver por el mismo motivo (el shopper tenía el original), o anulada o reenviada otra vez con el mismo problema (no lo tenía).
+  4. Si las dos personas coinciden en menos del 80% de los casos, en el total o en los motivos ambiguos que la PM marca antes de clasificar, se ajusta la clave y se reclasifica una vez. Si siguen sin coincidir, el resultado es `inconclusive`.
+  5. Para cada devolución detectable, se mira cómo terminó: reenviada y aprobada, o devuelta de nuevo por otro motivo (el shopper tenía el original); o anulada o reenviada otra vez con el mismo problema (no lo tenía). La unidad es la devolución.
 - **With whom:** sin participantes. Son datos de la plataforma o de los Excel de devueltos de las agencias. La extracción es de tech; la clasificación, de la PM más una analista de QA.
 - **Material needed:**
   - Clave de clasificación con los criterios de arriba y 2 ejemplos por categoría.
   - Planilla de clasificación: id de la devolución, agencia, motivo textual, categoría según cada clasificadora, cómo terminó, y si el shopper tenía el original.
   - Pedido de extracción para tech: qué campos y qué olas.
   - Queda afuera a propósito: no se le pregunta nada a los shoppers ni a las agencias, y no se diseña ninguna pantalla de validación.
-- **Material:** [materials/t2-validacion-en-carga/](materials/t2-validacion-en-carga/): pedido de extracción para tech, clave de clasificación, planilla de clasificación (CSV) y lectura del resultado. Condición previa cumplida: la plataforma guarda el motivo de la devolución (2026-12-21). La señal (a) se calcula sobre las devoluciones por datos faltantes, como dice la creencia #13 (lectura acordada el 2026-12-21).
+- **Material:** [materials/t2-validacion-en-carga/](materials/t2-validacion-en-carga/): pedido de extracción para tech, clave de clasificación, planilla de clasificación (CSV) y lectura del resultado. Condición previa cumplida: la plataforma guarda el motivo de la devolución (2026-12-21). La señal (a) se calcula sobre las devoluciones por datos faltantes, como dice la creencia #13 (lectura acordada el 2026-12-21). Clave, planilla, pedido de extracción y lectura revisados el 2026-12-21 después del ensayo sintético: ambiguos marcados y con acuerdo propio, mínimo de audio por agencia, "devuelto de nuevo por otro motivo" cuenta como que tenía el original, unidad por devolución y (b) por tipo de faltante como dato informativo.
 - **Duration:** 2 semanas: la confirmación de tech y la extracción, y después la clasificación.
 - **Signal and threshold:**
   - (a) Porcentaje de devoluciones detectables al enviar. **Umbral: al menos el 60%.**
@@ -153,5 +153,56 @@ Se prueban dos alternativas: A3 (`guia-chequeo-campo`) y A1 (`validacion-en-carg
      los tipos de visita de competencia y de demostración, y cómo ver la fecha de una foto.
   5. Diseñar el concierge como T3, con su propio umbral.
 - **Decisión:** ninguna. La corrida real de T1 sigue pendiente.
+
+### Ensayo sintético de T2 (2026-12-21)
+
+- **Provenance:** synthetic. Es un ensayo de punta a punta con una extracción y dos
+  clasificadoras simuladas
+  ([materials/t2-validacion-en-carga/ensayo-sintetico/](materials/t2-validacion-en-carga/ensayo-sintetico/)).
+  No es evidencia: no decide T2 y no anota la #13.
+- **Cuentas:** 412 devoluciones de 5 agencias; muestra de 300; acuerdo del 82,7%.
+  (a) = 67,1% (163 de 243) y (b) = 52,3% (78 de 149). En el ensayo daría `passed`.
+- **Es frágil:** en los motivos ambiguos el acuerdo baja al 43%, y según qué
+  clasificadora los resuelva, (a) va de 61,0% a 69,6%. Si las 6 devoluciones
+  "reenviado y devuelto de nuevo por otro motivo" cuentan como "no lo tenía", (b) da
+  48,3% y el resultado pasa a `failed`.
+- **Qué hay que corregir antes de la corrida real:**
+  1. Resolver en la clave "Audio cortado" sin duración y "Falta la foto de X", y medir
+     el acuerdo también sobre los ambiguos.
+  2. Fijar en la clave qué es "devuelto de nuevo por otro motivo" para (b).
+  3. Usar el mínimo de audio de cada agencia, como dice la spec; sin mínimo, solo
+     cuenta como D el audio ausente o que no se puede reproducir.
+  4. Fijar la unidad (devolución o reporte) para los reportes devueltos más de una vez.
+  5. Agregar a la planilla la opción del motivo, la duración del audio, la fecha de las
+     fotos y el mínimo configurado.
+  6. Registrar (b) por tipo de faltante, como dato informativo.
+- **Correcciones aplicadas** el 2026-12-21 en los materiales de T2 (clave, planilla,
+  pedido de extracción y lectura).
+- **Decisión:** ninguna. La corrida real de T2 sigue pendiente de la extracción de tech.
+
+### Segundo ensayo sintético de T1, sobre el diseño revisado (2026-12-21)
+
+- **Provenance:** synthetic
+  ([materials/t1-guia-chequeo-campo/ensayo-sintetico-2/](materials/t1-guia-chequeo-campo/ensayo-sintetico-2/)).
+  Son 9 agencias distintas de las del primer ensayo, elegidas para tocar los bordes de
+  la regla. No es evidencia: no decide T1, no decide A3 y no anota la #12.
+- **Cuentas:** 9 contactadas, 1 excluida por tener chequeo, 8 que conversaron. 3
+  compromisos cuentan (37,5%): en el ensayo daría `failed`. 3 de las 4 que no se
+  comprometieron aceptan solo la guía para shoppers → change. Motivos: tiempo de campo 2,
+  falta de herramienta 1, no lo ven como problema 1.
+- **Es frágil:** con una confirmación tarde que contara, pasa (4 de 8). Con el diseño
+  anterior, en el que las parciales contaban, este mismo grupo pasaba (5 de 8).
+- **Qué hay que corregir antes de la corrida real:**
+  1. Qué pasa si la persona de campo no estuvo en la conversación ni confirmó.
+  2. Si "no se comprometen", en la regla de change, incluye a quien confirmó tarde.
+  3. Qué regla va primero cuando se cumplen change y discard, y si el motivo se usa
+     igual para elegir entre A2 y A1.
+  4. Una pregunta de reclutamiento sobre la tasa de devolución, para dejar afuera a las
+     agencias que no sienten el problema.
+  5. El tiempo de campo, en horas por semana.
+- **Lectura junto con T2:**
+  [materials/analisis-cruzado-ensayos.md](materials/analisis-cruzado-ensayos.md).
+- **Decisión:** ninguna. La corrida real de T1 sigue pendiente, y sus materiales todavía
+  no se rearmaron con `/build-solution-test`.
 
 ## Decisión

@@ -35,7 +35,7 @@ En las agencias donde nadie controla que el reporte esté completo antes de que 
 ## Resultado de negocio
 
 - **Métrica principal: retención en la renovación** de las agencias automotrices. Va directo sobre la creencia #1 del overview: las agencias se van por la inestabilidad del flujo de carga (fotos o audios perdidos).
-- **Métrica de guarda: tasa de upgrade de Avanzado a Corporativo**, para ver si la solución se empaqueta como valor de plan.
+- **Métrica de guarda: tasa de aceptación de visitas de los shoppers** en las agencias del segmento, para ver si los controles en la carga espantan a los shoppers, que trabajan para varias agencias. Reemplaza a la tasa de upgrade de Avanzado a Corporativo el 2026-12-21: la solución se incluye en todos los planes ([spec](../../features/validacion-en-carga/spec.md)).
 
 ## Restricciones
 
