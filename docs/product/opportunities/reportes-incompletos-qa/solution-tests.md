@@ -2,7 +2,7 @@
 created: 2026-12-21 11:32
 opportunity: reportes-incompletos-qa
 solutions: docs/product/opportunities/reportes-incompletos-qa/solutions.md
-status: designed
+status: ready
 ---
 
 # Tests de solución para: Reportes incompletos que vuelven a QA una y otra vez
@@ -44,7 +44,7 @@ Se prueban dos alternativas: A3 (`guia-chequeo-campo`) y A1 (`validacion-en-carg
 
 ## T2. validacion-en-carga: cuántas devoluciones se podían detectar al enviar
 
-- **Test status:** designed
+- **Test status:** ready
 - **Designed:** 2026-12-21
 - **Belief under test:** #13 [feature: validacion-en-carga] [value] "Al menos el 60% de las devoluciones por datos faltantes son de algo que se puede detectar al enviar el reporte (audio más corto de lo esperado, fotos sin metadatos o con otra fecha), y en esos casos el shopper todavía tiene el archivo original."
 - **Risk:** [value]
@@ -63,7 +63,7 @@ Se prueban dos alternativas: A3 (`guia-chequeo-campo`) y A1 (`validacion-en-carg
   - Planilla de clasificación: id de la devolución, agencia, motivo textual, categoría según cada clasificadora, cómo terminó, y si el shopper tenía el original.
   - Pedido de extracción para tech: qué campos y qué olas.
   - Queda afuera a propósito: no se le pregunta nada a los shoppers ni a las agencias, y no se diseña ninguna pantalla de validación.
-- **Material:**
+- **Material:** [materials/t2-validacion-en-carga/](materials/t2-validacion-en-carga/): pedido de extracción para tech, clave de clasificación, planilla de clasificación (CSV) y lectura del resultado. Condición previa cumplida: la plataforma guarda el motivo de la devolución (2026-12-21). La señal (a) se calcula sobre las devoluciones por datos faltantes, como dice la creencia #13 (lectura acordada el 2026-12-21).
 - **Duration:** 2 semanas: la confirmación de tech y la extracción, y después la clasificación.
 - **Signal and threshold:**
   - (a) Porcentaje de devoluciones detectables al enviar. **Umbral: al menos el 60%.**
@@ -79,5 +79,28 @@ Se prueban dos alternativas: A3 (`guia-chequeo-campo`) y A1 (`validacion-en-carg
   - Después, un `technical-test` de tech sobre los metadatos de fotos subidas desde la galería.
 
 ## Resultados
+
+### Ensayo sintético de T1 y del concierge (2026-12-21)
+
+- **Provenance:** synthetic. Es un ensayo de punta a punta con datos inventados
+  ([materials/t1-guia-chequeo-campo/ensayo-sintetico/](materials/t1-guia-chequeo-campo/ensayo-sintetico/)
+  y `docs/product/evidence/field-checks/`). No es evidencia: no decide T1, no decide A3
+  y no anota la #12.
+- **T1 (compromiso):** 8 agencias contactadas, 1 excluida por tener chequeo, 7 que conversaron.
+  5 compromisos confirmados por escrito en plazo (71%): en el ensayo daría `passed`.
+- **Concierge:** sobre el total, la devolución baja de 22,0% a 11,1% (49%). Por agencia,
+  baja al menos un 30% en 3 de 5. Las dos que no llegan chequearon en tanda o dos veces
+  por semana, no el mismo día.
+- **T2:** `not run`. `registro-faltantes.csv` no es la fuente diseñada (son faltantes
+  encontrados por campo, no devoluciones de QA), y además es sintético.
+- **Qué hay que corregir antes de la corrida real:**
+  1. Fijar si el 30% del concierge se mide sobre el total o por agencia.
+  2. Que el compromiso de T1 incluya chequear el mismo día, o registrar la frecuencia aparte.
+  3. Agregar a la planilla: confirmación tardía con ejecución, quién se comprometió por
+     quién, tiempo de campo y mínimos de audio definidos o no.
+  4. Agregar a la guía una salida para los faltantes que nunca se van a poder conseguir,
+     los tipos de visita de competencia y de demostración, y cómo ver la fecha de una foto.
+  5. Diseñar el concierge como T3, con su propio umbral.
+- **Decisión:** ninguna. La corrida real de T1 sigue pendiente.
 
 ## Decisión

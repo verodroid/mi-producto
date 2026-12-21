@@ -1,0 +1,195 @@
+source,archivo,controlador,agencia,pais,codigo_visita,tipo,que_faltaba,veces_pedido,resolucion,dias_hasta_completar
+synthetic,2027-03-11-ana-belen-tissera.md,Ana Belén Tissera,Tándem Investigación,Argentina,TI-SE-03,TD,"audio de 28 min, mínimo 35",1,completado mismo día,0
+synthetic,2027-03-11-ana-belen-tissera.md,Ana Belén Tissera,Tándem Investigación,Argentina,TI-SE-07,S,fotos sin fecha ni hora,1,completado mismo día,0
+synthetic,2027-03-11-ana-belen-tissera.md,Ana Belén Tissera,Tándem Investigación,Argentina,TI-SE-11,TD,audio se corta antes de la oferta,1,completado mismo día,0
+synthetic,2027-03-11-ana-belen-tissera.md,Ana Belén Tissera,Tándem Investigación,Argentina,TI-SE-16,TD,fecha de foto distinta de la visita (fotos de febrero),2,escalado a QA por sospecha (fotos de otra ola),-
+synthetic,2027-03-11-ana-belen-tissera.md,Ana Belén Tissera,Tándem Investigación,Argentina,TI-SE-17,S,fotos sin fecha ni hora,1,completado mismo día,0
+synthetic,2027-03-11-ana-belen-tissera.md,Ana Belén Tissera,Tándem Investigación,Argentina,TI-SE-20,TD,audio se corta antes de la oferta,1,completado mismo día,0
+synthetic,2027-03-11-ana-belen-tissera.md,Ana Belén Tissera,Tándem Investigación,Argentina,TI-SE-29,TD,fotos sin fecha ni hora,1,completado mismo día,0
+synthetic,2027-03-11-ana-belen-tissera.md,Ana Belén Tissera,Tándem Investigación,Argentina,TI-SE-34,TD,falta foto del auto de prueba con patente,1,completado mismo día,0
+synthetic,2027-03-11-ana-belen-tissera.md,Ana Belén Tissera,Tándem Investigación,Argentina,TI-SE-41,S,fotos sin fecha ni hora,1,completado mismo día,0
+synthetic,2027-03-11-ana-belen-tissera.md,Ana Belén Tissera,Tándem Investigación,Argentina,TI-SE-48,TD,fecha de foto distinta de la visita (fotos de enero),2,escalado a QA por sospecha (fotos de otra ola),-
+synthetic,2027-03-11-ana-belen-tissera.md,Ana Belén Tissera,Tándem Investigación,Argentina,TI-SE-55,TD,"audio de 31 min, mínimo 35",1,completado mismo día,0
+synthetic,2027-03-12-lucia-sanguinetti.md,Lucía Sanguinetti,Faro Investigación,Uruguay,FI-03-19,TD,"audio de 16 min, mínimo 25 (se quedó sin batería; la segunda parte quedó en el celular)",1,completado mismo día,0
+synthetic,2027-03-12-marisol-quiroga.md,Marisol Quiroga,Mirada Sur,Argentina,MS-0302-008,S,fotos sin fecha ni hora (pasaron por WhatsApp),1,completado mismo día,0
+synthetic,2027-03-12-marisol-quiroga.md,Marisol Quiroga,Mirada Sur,Argentina,MS-0302-014,TD,"audio de 17 min, mínimo 30",1,completado mismo día (tenía la segunda parte),0
+synthetic,2027-03-12-marisol-quiroga.md,Marisol Quiroga,Mirada Sur,Argentina,MS-0303-022,T,falta foto de la orden de reparación,2,completado día siguiente,1
+synthetic,2027-03-12-marisol-quiroga.md,Marisol Quiroga,Mirada Sur,Argentina,MS-0303-027,S,audio se corta a los 12 min,1,completado mismo día,0
+synthetic,2027-03-12-marisol-quiroga.md,Marisol Quiroga,Mirada Sur,Argentina,MS-0304-033,S,fotos sin fecha ni hora,1,completado mismo día,0
+synthetic,2027-03-12-marisol-quiroga.md,Marisol Quiroga,Mirada Sur,Argentina,MS-0304-039,TD,no hay audio,2,anulado (el celular no grabó; shopper no tenía archivo),-
+synthetic,2027-03-12-marisol-quiroga.md,Marisol Quiroga,Mirada Sur,Argentina,MS-0305-044,S,fotos sin fecha ni hora,1,completado mismo día,0
+synthetic,2027-03-12-marisol-quiroga.md,Marisol Quiroga,Mirada Sur,Argentina,MS-0305-048,TD,"audio de 24 min, mínimo 30",1,completado mismo día,0
+synthetic,2027-03-12-marisol-quiroga.md,Marisol Quiroga,Mirada Sur,Argentina,MS-0308-055,S,fecha de foto distinta de la visita (una foto del día anterior),2,completado mismo día (era la foto del frente sacada antes),0
+synthetic,2027-03-12-marisol-quiroga.md,Marisol Quiroga,Mirada Sur,Argentina,MS-0309-062,S,fotos sin fecha ni hora,1,completado mismo día,0
+synthetic,2027-03-12-marisol-quiroga.md,Marisol Quiroga,Mirada Sur,Argentina,MS-0309-064,TD,"audio de 21 min, mínimo 30",1,completado mismo día,0
+synthetic,2027-03-12-marisol-quiroga.md,Marisol Quiroga,Mirada Sur,Argentina,MS-0309-066,T,falta foto de la orden de reparación,1,completado mismo día,0
+synthetic,2027-03-12-marisol-quiroga.md,Marisol Quiroga,Mirada Sur,Argentina,MS-0310-080,S,audio se corta a los 9 min,1,completado mismo día,0
+synthetic,2027-03-12-marisol-quiroga.md,Marisol Quiroga,Mirada Sur,Argentina,MS-0310-084,S,fotos sin fecha ni hora,1,completado mismo día,0
+synthetic,2027-03-12-marisol-quiroga.md,Marisol Quiroga,Mirada Sur,Argentina,MS-0310-091,TD,"audio de 19 min, mínimo 30",2,completado día siguiente,1
+synthetic,2027-03-12-marisol-quiroga.md,Marisol Quiroga,Mirada Sur,Argentina,MS-0311-102,S,fotos sin fecha ni hora,1,completado mismo día,0
+synthetic,2027-03-12-marisol-quiroga.md,Marisol Quiroga,Mirada Sur,Argentina,MS-0311-107,T,audio se corta a los 6 min,1,completado mismo día,0
+synthetic,2027-03-12-marisol-quiroga.md,Marisol Quiroga,Mirada Sur,Argentina,MS-0312-118,S,fotos sin fecha ni hora,1,completado mismo día,0
+synthetic,2027-03-12-marisol-quiroga.md,Marisol Quiroga,Mirada Sur,Argentina,MS-0312-121,TD,"audio de 26 min, mínimo 30",1,completado mismo día,0
+synthetic,2027-03-15-renata-olmos.md,Renata Olmos,Prisma CX,Argentina,PX-DE-0301-07,S,fotos sin fecha ni hora,1,completado mismo día,0
+synthetic,2027-03-15-renata-olmos.md,Renata Olmos,Prisma CX,Argentina,PX-DE-0301-12,TD,"audio de 18 min, mínimo 30",1,completado mismo día,0
+synthetic,2027-03-15-renata-olmos.md,Renata Olmos,Prisma CX,Argentina,PX-DE-0302-04,T,falta foto de la orden de reparación,1,completado mismo día,0
+synthetic,2027-03-15-renata-olmos.md,Renata Olmos,Prisma CX,Argentina,PX-DE-0302-15,S,fotos sin fecha ni hora,1,completado mismo día,0
+synthetic,2027-03-15-renata-olmos.md,Renata Olmos,Prisma CX,Argentina,PX-DE-0302-19,S,audio se corta a los 14 min,1,completado mismo día,0
+synthetic,2027-03-15-renata-olmos.md,Renata Olmos,Prisma CX,Argentina,PX-DE-0303-02,TD,no hay audio,2,anulado (no tenía el archivo),-
+synthetic,2027-03-15-renata-olmos.md,Renata Olmos,Prisma CX,Argentina,PX-DE-0303-11,S,fotos sin fecha ni hora,1,completado mismo día,0
+synthetic,2027-03-15-renata-olmos.md,Renata Olmos,Prisma CX,Argentina,PX-DE-0304-06,T,"audio de 9 min, mínimo 12",1,completado mismo día,0
+synthetic,2027-03-15-renata-olmos.md,Renata Olmos,Prisma CX,Argentina,PX-DE-0304-13,S,fecha de foto distinta de la visita,2,completado día siguiente (cargó mal la fecha de la visita),1
+synthetic,2027-03-15-renata-olmos.md,Renata Olmos,Prisma CX,Argentina,PX-DE-0305-03,S,fotos sin fecha ni hora,1,completado mismo día,0
+synthetic,2027-03-15-renata-olmos.md,Renata Olmos,Prisma CX,Argentina,PX-DE-0305-09,TD,"audio de 26 min, mínimo 30",1,completado mismo día,0
+synthetic,2027-03-15-renata-olmos.md,Renata Olmos,Prisma CX,Argentina,PX-DE-0305-17,T,falta foto de la orden de reparación,1,completado mismo día,0
+synthetic,2027-03-15-renata-olmos.md,Renata Olmos,Prisma CX,Argentina,PX-DE-0308-03,T,falta foto de la orden de reparación,1,completado mismo día,0
+synthetic,2027-03-15-renata-olmos.md,Renata Olmos,Prisma CX,Argentina,PX-DE-0308-04,S,fotos sin fecha ni hora,1,completado mismo día,0
+synthetic,2027-03-15-renata-olmos.md,Renata Olmos,Prisma CX,Argentina,PX-DE-0308-06,TD,"audio de 23 min, mínimo 30",1,completado mismo día,0
+synthetic,2027-03-15-renata-olmos.md,Renata Olmos,Prisma CX,Argentina,PX-DE-0308-15,S,audio se corta a los 22 min,1,completado mismo día,0
+synthetic,2027-03-15-renata-olmos.md,Renata Olmos,Prisma CX,Argentina,PX-DE-0309-05,S,fotos sin fecha ni hora,1,completado mismo día,0
+synthetic,2027-03-15-renata-olmos.md,Renata Olmos,Prisma CX,Argentina,PX-DE-0309-14,TD,fotos sin fecha ni hora,1,completado mismo día,0
+synthetic,2027-03-15-renata-olmos.md,Renata Olmos,Prisma CX,Argentina,PX-DE-0309-20,T,falta foto de la orden de reparación,2,completado día siguiente,1
+synthetic,2027-03-15-renata-olmos.md,Renata Olmos,Prisma CX,Argentina,PX-DE-0310-08,S,"audio de 15 min, mínimo 20",1,completado mismo día,0
+synthetic,2027-03-15-renata-olmos.md,Renata Olmos,Prisma CX,Argentina,PX-DE-0310-16,S,fotos sin fecha ni hora,1,completado mismo día,0
+synthetic,2027-03-15-renata-olmos.md,Renata Olmos,Prisma CX,Argentina,PX-DE-0311-03,TD,audio se corta antes del cierre,2,anulado (no tenía el resto),-
+synthetic,2027-03-15-renata-olmos.md,Renata Olmos,Prisma CX,Argentina,PX-DE-0311-10,S,fotos sin fecha ni hora,1,completado mismo día,0
+synthetic,2027-03-15-renata-olmos.md,Renata Olmos,Prisma CX,Argentina,PX-DE-0311-18,T,"audio de 10 min, mínimo 12",1,completado mismo día,0
+synthetic,2027-03-15-renata-olmos.md,Renata Olmos,Prisma CX,Argentina,PX-DE-0312-06,S,faltan 2 fotos del salón,1,completado mismo día,0
+synthetic,2027-03-15-renata-olmos.md,Renata Olmos,Prisma CX,Argentina,PX-DE-0312-13,S,fotos sin fecha ni hora,1,completado mismo día,0
+synthetic,2027-03-15-renata-olmos.md,Renata Olmos,Prisma CX,Argentina,PX-DE-0312-21,TD,"audio de 21 min, mínimo 30",2,completado día siguiente,1
+synthetic,2027-03-15-renata-olmos.md,Renata Olmos,Prisma CX,Argentina,PX-DE-0315-02,S,fotos sin fecha ni hora,1,completado mismo día,0
+synthetic,2027-03-15-renata-olmos.md,Renata Olmos,Prisma CX,Argentina,PX-DE-0315-09,T,falta foto de la orden de reparación,1,completado mismo día,0
+synthetic,2027-03-15-renata-olmos.md,Renata Olmos,Prisma CX,Argentina,PX-DE-0315-12,S,fotos sin fecha ni hora,1,completado mismo día,0
+synthetic,2027-03-15-tomas-bergero.md,Tomás Bergero,Pulso Auto,Argentina,PA-301-03,S,audio de 11 min (mínimo usado: 15),1,completado mismo día,0
+synthetic,2027-03-15-tomas-bergero.md,Tomás Bergero,Pulso Auto,Argentina,PA-301-07,TD,fotos sin fecha ni hora,2,completado día siguiente,1
+synthetic,2027-03-15-tomas-bergero.md,Tomás Bergero,Pulso Auto,Argentina,PA-302-02,S,falta foto de lista de precios,1,completado mismo día,0
+synthetic,2027-03-15-tomas-bergero.md,Tomás Bergero,Pulso Auto,Argentina,PA-302-05,TD,audio de 22 min (mínimo usado: 25),1,"pasó sin cambios: la visita duró eso, el shopper lo explicó",0
+synthetic,2027-03-15-tomas-bergero.md,Tomás Bergero,Pulso Auto,Argentina,PA-303-04,S,fotos sin fecha ni hora,1,completado mismo día,0
+synthetic,2027-03-15-tomas-bergero.md,Tomás Bergero,Pulso Auto,Argentina,PA-303-08,S,audio se corta antes del cierre,2,completado día siguiente,1
+synthetic,2027-03-15-tomas-bergero.md,Tomás Bergero,Pulso Auto,Argentina,PA-304-01,TD,no hay audio,1,completado mismo día (se había subido a otra visita),0
+synthetic,2027-03-15-tomas-bergero.md,Tomás Bergero,Pulso Auto,Argentina,PA-304-06,S,fotos sin fecha ni hora,1,completado mismo día,0
+synthetic,2027-03-15-tomas-bergero.md,Tomás Bergero,Pulso Auto,Argentina,PA-305-02,S,audio de 14 min (mínimo usado: 15),1,pasó sin cambios: la visita duró eso,0
+synthetic,2027-03-15-tomas-bergero.md,Tomás Bergero,Pulso Auto,Argentina,PA-305-09,TD,fecha de foto distinta de la visita,2,completado mismo día (cargó mal la fecha de la visita),0
+synthetic,2027-03-15-tomas-bergero.md,Tomás Bergero,Pulso Auto,Argentina,PA-308-03,S,fotos sin fecha ni hora,1,completado mismo día,0
+synthetic,2027-03-15-tomas-bergero.md,Tomás Bergero,Pulso Auto,Argentina,PA-308-05,TD,audio de 18 min (mínimo usado: 25),1,completado mismo día,0
+synthetic,2027-03-15-tomas-bergero.md,Tomás Bergero,Pulso Auto,Argentina,PA-309-04,S,falta foto del frente,1,completado mismo día,0
+synthetic,2027-03-15-tomas-bergero.md,Tomás Bergero,Pulso Auto,Argentina,PA-309-07,TD,fotos sin fecha ni hora,1,completado mismo día,0
+synthetic,2027-03-15-tomas-bergero.md,Tomás Bergero,Pulso Auto,Argentina,PA-310-02,S,audio de 13 min (mínimo usado: 15),1,completado mismo día,0
+synthetic,2027-03-15-tomas-bergero.md,Tomás Bergero,Pulso Auto,Argentina,PA-310-03,TD,fotos sin fecha ni hora,1,completado mismo día,0
+synthetic,2027-03-15-tomas-bergero.md,Tomás Bergero,Pulso Auto,Argentina,PA-310-06,S,audio se corta antes del cierre,2,anulado (el shopper no tenía el resto),-
+synthetic,2027-03-15-tomas-bergero.md,Tomás Bergero,Pulso Auto,Argentina,PA-310-09,S,falta foto de lista de precios,1,completado mismo día,0
+synthetic,2027-03-15-tomas-bergero.md,Tomás Bergero,Pulso Auto,Argentina,PA-311-02,S,fotos sin fecha ni hora,2,completado día siguiente,1
+synthetic,2027-03-15-tomas-bergero.md,Tomás Bergero,Pulso Auto,Argentina,PA-311-06,TD,audio de 20 min (mínimo usado: 25),1,completado mismo día,0
+synthetic,2027-03-15-tomas-bergero.md,Tomás Bergero,Pulso Auto,Argentina,PA-312-01,S,fecha y hora de la visita fuera del horario (cargó 21:30),1,completado mismo día (era 12:30),0
+synthetic,2027-03-15-tomas-bergero.md,Tomás Bergero,Pulso Auto,Argentina,PA-312-04,TD,fotos sin fecha ni hora,2,completado día siguiente,1
+synthetic,2027-03-15-tomas-bergero.md,Tomás Bergero,Pulso Auto,Argentina,PA-315-03,S,audio se corta antes del cierre,1,completado mismo día,0
+synthetic,2027-03-15-tomas-bergero.md,Tomás Bergero,Pulso Auto,Argentina,PA-315-05,S,fotos sin fecha ni hora,1,completado mismo día,0
+synthetic,2027-03-16-camila-fuentes.md,Camila Fuentes,Andes Shopper Lab,Chile,AS-CN-0301-05,C,no hay audio,1,completado mismo día (se había quedado sin subir),0
+synthetic,2027-03-16-camila-fuentes.md,Camila Fuentes,Andes Shopper Lab,Chile,AS-CN-0302-03,S,fotos sin fecha ni hora,1,completado mismo día,0
+synthetic,2027-03-16-camila-fuentes.md,Camila Fuentes,Andes Shopper Lab,Chile,AS-CN-0303-06,C,"audio de 11 min, mínimo 15",1,completado mismo día,0
+synthetic,2027-03-16-camila-fuentes.md,Camila Fuentes,Andes Shopper Lab,Chile,AS-CN-0305-04,C,"audio de 9 min, mínimo 15",1,completado mismo día,0
+synthetic,2027-03-16-camila-fuentes.md,Camila Fuentes,Andes Shopper Lab,Chile,AS-CN-0309-02,C,audio se corta antes del cierre,2,anulado (no tenía el resto),-
+synthetic,2027-03-16-camila-fuentes.md,Camila Fuentes,Andes Shopper Lab,Chile,AS-CN-0310-07,S,faltan 2 fotos del salón,1,completado mismo día,0
+synthetic,2027-03-16-camila-fuentes.md,Camila Fuentes,Andes Shopper Lab,Chile,AS-CN-0312-01,C,fecha y hora de la visita fuera del horario,1,completado mismo día (puso PM en vez de AM),0
+synthetic,2027-03-16-camila-fuentes.md,Camila Fuentes,Andes Shopper Lab,Chile,AS-CN-0315-04,C,fotos sin fecha ni hora,1,completado mismo día,0
+synthetic,2027-03-16-micaela-godoy.md,Micaela Godoy,Ojo Cliente,Argentina,OC-M-0301-4,S,falta foto de lista de precios,1,completado mismo día,0
+synthetic,2027-03-16-micaela-godoy.md,Micaela Godoy,Ojo Cliente,Argentina,OC-M-0301-9,S,fotos sin fecha ni hora,1,completado mismo día,0
+synthetic,2027-03-16-micaela-godoy.md,Micaela Godoy,Ojo Cliente,Argentina,OC-M-0302-2,SV,falta foto del comprobante,2,completado día siguiente,1
+synthetic,2027-03-16-micaela-godoy.md,Micaela Godoy,Ojo Cliente,Argentina,OC-M-0302-7,S,falta foto de moto exhibida con precio,1,completado mismo día,0
+synthetic,2027-03-16-micaela-godoy.md,Micaela Godoy,Ojo Cliente,Argentina,OC-M-0303-5,S,"audio de 6 min, mínimo 10",1,completado mismo día,0
+synthetic,2027-03-16-micaela-godoy.md,Micaela Godoy,Ojo Cliente,Argentina,OC-M-0303-8,S,fotos sin fecha ni hora,2,completado mismo día,0
+synthetic,2027-03-16-micaela-godoy.md,Micaela Godoy,Ojo Cliente,Argentina,OC-M-0304-3,SV,falta foto del mostrador de service,1,completado mismo día,0
+synthetic,2027-03-16-micaela-godoy.md,Micaela Godoy,Ojo Cliente,Argentina,OC-M-0305-6,S,falta foto de lista de precios,1,completado mismo día,0
+synthetic,2027-03-16-micaela-godoy.md,Micaela Godoy,Ojo Cliente,Argentina,OC-M-0305-10,S,no hay audio,2,anulado (el celular no grabó),-
+synthetic,2027-03-16-micaela-godoy.md,Micaela Godoy,Ojo Cliente,Argentina,OC-M-0308-2,S,fotos sin fecha ni hora,1,completado mismo día,0
+synthetic,2027-03-16-micaela-godoy.md,Micaela Godoy,Ojo Cliente,Argentina,OC-M-0309-1,S,faltan lista de precios y moto exhibida con precio,1,completado mismo día,0
+synthetic,2027-03-16-micaela-godoy.md,Micaela Godoy,Ojo Cliente,Argentina,OC-M-0309-3,SV,fotos sin fecha ni hora,1,completado mismo día,0
+synthetic,2027-03-16-micaela-godoy.md,Micaela Godoy,Ojo Cliente,Argentina,OC-M-0309-7,S,falta foto del salón,1,completado mismo día,0
+synthetic,2027-03-16-micaela-godoy.md,Micaela Godoy,Ojo Cliente,Argentina,OC-M-0310-4,SV,falta foto del comprobante,2,anulado (el shopper no pidió comprobante),-
+synthetic,2027-03-16-micaela-godoy.md,Micaela Godoy,Ojo Cliente,Argentina,OC-M-0310-8,S,audio se corta antes del cierre,1,completado mismo día,0
+synthetic,2027-03-16-micaela-godoy.md,Micaela Godoy,Ojo Cliente,Argentina,OC-M-0311-1,S,fotos sin fecha ni hora,2,completado día siguiente,1
+synthetic,2027-03-16-micaela-godoy.md,Micaela Godoy,Ojo Cliente,Argentina,OC-M-0312-5,S,falta foto de lista de precios,1,completado mismo día,0
+synthetic,2027-03-16-micaela-godoy.md,Micaela Godoy,Ojo Cliente,Argentina,OC-M-0315-3,SV,fotos sin fecha ni hora,1,completado mismo día,0
+synthetic,2027-03-16-micaela-godoy.md,Micaela Godoy,Ojo Cliente,Argentina,OC-M-0315-9,S,"audio de 7 min, mínimo 10",1,completado mismo día,0
+synthetic,2027-03-16-micaela-godoy.md,Micaela Godoy,Ojo Cliente,Argentina,OC-M-0316-2,S,faltan 2 fotos (frente y salón),1,completado día siguiente,1
+synthetic,2027-03-17-hector-valdebenito.md,Héctor Valdebenito,Biobío Research,Chile,BB-0302-B,S,fotos sin fecha ni hora,1,completado mismo día,0
+synthetic,2027-03-17-hector-valdebenito.md,Héctor Valdebenito,Biobío Research,Chile,BB-0304-A,TD,audio se corta en el auto (entró una llamada),2,anulado y reprogramado,-
+synthetic,2027-03-17-hector-valdebenito.md,Héctor Valdebenito,Biobío Research,Chile,BB-0306-A,TD,audio se corta en el auto (entró una llamada),2,anulado y reprogramado,-
+synthetic,2027-03-17-hector-valdebenito.md,Héctor Valdebenito,Biobío Research,Chile,BB-0306-D,TD,audio se corta antes de la cotización,1,completado mismo día (tenía una segunda grabación),0
+synthetic,2027-03-17-hector-valdebenito.md,Héctor Valdebenito,Biobío Research,Chile,BB-0309-C,S,falta foto del frente,1,completado mismo día,0
+synthetic,2027-03-17-hector-valdebenito.md,Héctor Valdebenito,Biobío Research,Chile,BB-0311-A,TD,"audio de 14 min, mínimo usado 20",2,"pasó a QA con autorización (la visita fue corta, el vendedor no hizo la prueba completa)",-
+synthetic,2027-03-17-hector-valdebenito.md,Héctor Valdebenito,Biobío Research,Chile,BB-0313-B,TD,audio se corta en el auto (entró una llamada),2,anulado y reprogramado,-
+synthetic,2027-03-17-hector-valdebenito.md,Héctor Valdebenito,Biobío Research,Chile,BB-0315-A,S,fotos sin fecha ni hora,1,completado día siguiente,1
+synthetic,2027-03-17-hector-valdebenito.md,Héctor Valdebenito,Biobío Research,Chile,BB-0316-B,S,fecha y hora de la visita fuera del horario,2,completado mismo día (horario de verano del concesionario),0
+synthetic,2027-03-18-graciela-ponce.md,Graciela Ponce,Cuyo Consultores,Argentina,CC-K-004,S,audio muy corto (6 min),1,completado,1
+synthetic,2027-03-18-graciela-ponce.md,Graciela Ponce,Cuyo Consultores,Argentina,CC-K-009,TD,faltan fotos del auto de prueba,2,anulado (shopper borró las fotos del celular),-
+synthetic,2027-03-18-graciela-ponce.md,Graciela Ponce,Cuyo Consultores,Argentina,CC-K-015,S,audio se corta al principio,1,completado,3
+synthetic,2027-03-18-graciela-ponce.md,Graciela Ponce,Cuyo Consultores,Argentina,CC-K-021,TD,no hay audio,2,anulado (shopper no tenía el archivo),-
+synthetic,2027-03-18-graciela-ponce.md,Graciela Ponce,Cuyo Consultores,Argentina,CC-K-033,TD,no hay audio,2,anulado (shopper no encontró el archivo),-
+synthetic,2027-03-18-graciela-ponce.md,Graciela Ponce,Cuyo Consultores,Argentina,CC-K-035,TD,faltan fotos del auto de prueba,1,completado,1
+synthetic,2027-03-18-graciela-ponce.md,Graciela Ponce,Cuyo Consultores,Argentina,CC-K-039,TD,audio muy corto (9 min),2,pendiente al cierre,-
+synthetic,2027-03-18-graciela-ponce.md,Graciela Ponce,Cuyo Consultores,Argentina,CC-K-043,S,audio se corta a la mitad,2,anulado (shopper ya había borrado la grabación),-
+synthetic,2027-03-18-graciela-ponce.md,Graciela Ponce,Cuyo Consultores,Argentina,CC-K-055,S,fotos con fecha de otro día,1,completado,3
+synthetic,2027-03-18-graciela-ponce.md,Graciela Ponce,Cuyo Consultores,Argentina,CC-K-061,S,falta foto del frente,1,completado,4
+synthetic,2027-03-18-graciela-ponce.md,Graciela Ponce,Cuyo Consultores,Argentina,CC-K-068,TD,audio muy corto (11 min),2,pendiente al cierre,-
+synthetic,2027-03-18-graciela-ponce.md,Graciela Ponce,Cuyo Consultores,Argentina,CC-K-074,S,faltan 2 fotos del salón,2,anulado (cambió de celular),-
+synthetic,2027-03-18-graciela-ponce.md,Graciela Ponce,Cuyo Consultores,Argentina,CC-K-082,TD,no hay audio,2,pendiente al cierre,-
+synthetic,2027-03-18-graciela-ponce.md,Graciela Ponce,Cuyo Consultores,Argentina,CC-K-090,S,audio se corta antes del cierre,1,completado,3
+synthetic,2027-03-19-facundo-arrieta.md,Facundo Arrieta,Vértice Research,Argentina,VR-IT-0301-04,T,falta foto de la orden de reparación,1,completado mismo día,0
+synthetic,2027-03-19-facundo-arrieta.md,Facundo Arrieta,Vértice Research,Argentina,VR-IT-0302-02,S,fotos sin fecha ni hora,1,completado mismo día,0
+synthetic,2027-03-19-facundo-arrieta.md,Facundo Arrieta,Vértice Research,Argentina,VR-IT-0302-06,T,falta foto de la orden de reparación (el taller no la entregó),2,anulado y reprogramado,-
+synthetic,2027-03-19-facundo-arrieta.md,Facundo Arrieta,Vértice Research,Argentina,VR-IT-0303-01,S,"audio de 14 min, mínimo 20",1,completado mismo día,0
+synthetic,2027-03-19-facundo-arrieta.md,Facundo Arrieta,Vértice Research,Argentina,VR-IT-0303-05,T,falta foto de la orden de reparación (el taller no la entregó),2,pasó a QA con excepción autorizada por la cuenta,-
+synthetic,2027-03-19-facundo-arrieta.md,Facundo Arrieta,Vértice Research,Argentina,VR-IT-0304-03,T,fecha de foto distinta de la visita,1,completado mismo día (había cargado mal la fecha),0
+synthetic,2027-03-19-facundo-arrieta.md,Facundo Arrieta,Vértice Research,Argentina,VR-IT-0305-02,S,fotos sin fecha ni hora,1,completado mismo día,0
+synthetic,2027-03-19-facundo-arrieta.md,Facundo Arrieta,Vértice Research,Argentina,VR-IT-0305-07,T,falta foto de la orden de reparación,1,completado mismo día,0
+synthetic,2027-03-19-facundo-arrieta.md,Facundo Arrieta,Vértice Research,Argentina,VR-IT-0308-01,S,audio se corta a los 11 min,2,anulado y reprogramado,-
+synthetic,2027-03-19-facundo-arrieta.md,Facundo Arrieta,Vértice Research,Argentina,VR-IT-0308-04,T,falta foto de la orden de reparación (el taller no la entregó),3,anulado y reprogramado,-
+synthetic,2027-03-19-facundo-arrieta.md,Facundo Arrieta,Vértice Research,Argentina,VR-IT-0309-03,S,fotos sin fecha ni hora,1,completado mismo día,0
+synthetic,2027-03-19-facundo-arrieta.md,Facundo Arrieta,Vértice Research,Argentina,VR-IT-0309-06,T,"audio de 7 min, mínimo 10",1,completado mismo día,0
+synthetic,2027-03-19-facundo-arrieta.md,Facundo Arrieta,Vértice Research,Argentina,VR-IT-0310-02,T,falta foto de la orden de reparación,2,completado día siguiente,1
+synthetic,2027-03-19-facundo-arrieta.md,Facundo Arrieta,Vértice Research,Argentina,VR-IT-0311-01,T,falta foto de la orden de reparación (el taller no la entregó),2,anulado y reprogramado,-
+synthetic,2027-03-19-facundo-arrieta.md,Facundo Arrieta,Vértice Research,Argentina,VR-IT-0311-03,T,fecha de foto distinta de la visita (fotos de febrero),2,escalado a QA por sospecha,-
+synthetic,2027-03-19-facundo-arrieta.md,Facundo Arrieta,Vértice Research,Argentina,VR-IT-0311-04,S,fotos sin fecha ni hora,1,completado mismo día,0
+synthetic,2027-03-19-facundo-arrieta.md,Facundo Arrieta,Vértice Research,Argentina,VR-IT-0311-07,T,falta foto de la orden de reparación (el taller no la entregó),3,pasó a QA con excepción autorizada por la cuenta,-
+synthetic,2027-03-19-facundo-arrieta.md,Facundo Arrieta,Vértice Research,Argentina,VR-IT-0312-05,S,fotos sin fecha ni hora,1,completado mismo día,0
+synthetic,2027-03-19-facundo-arrieta.md,Facundo Arrieta,Vértice Research,Argentina,VR-IT-0315-02,T,falta foto de la orden de reparación (el taller no la entregó),2,anulado y reprogramado,-
+synthetic,2027-03-19-facundo-arrieta.md,Facundo Arrieta,Vértice Research,Argentina,VR-IT-0315-06,S,audio se corta antes del cierre,1,completado mismo día,0
+synthetic,2027-03-19-facundo-arrieta.md,Facundo Arrieta,Vértice Research,Argentina,VR-IT-0316-03,T,fecha de foto distinta de la visita (fotos de enero),2,escalado a QA por sospecha,-
+synthetic,2027-03-19-facundo-arrieta.md,Facundo Arrieta,Vértice Research,Argentina,VR-IT-0317-01,S,fotos sin fecha ni hora,1,completado mismo día,0
+synthetic,2027-03-19-nicolas-peralta.md,Nicolás Peralta,Norte Mystery,Argentina,NM-AG-04,S,hora de la visita fuera del horario (cargó la hora de carga),1,completado mismo día,0
+synthetic,2027-03-19-nicolas-peralta.md,Nicolás Peralta,Norte Mystery,Argentina,NM-AG-07,DC,"audio de 22 min, mínimo 30",1,completado al día siguiente (sin señal en el campo),1
+synthetic,2027-03-19-nicolas-peralta.md,Nicolás Peralta,Norte Mystery,Argentina,NM-AG-11,S,hora de la visita fuera del horario (cargó la hora de carga),1,completado mismo día,0
+synthetic,2027-03-19-nicolas-peralta.md,Nicolás Peralta,Norte Mystery,Argentina,NM-AG-15,DC,faltan fotos de la máquina en demostración,2,completado a los 2 días (sin señal en el campo),2
+synthetic,2027-03-19-nicolas-peralta.md,Nicolás Peralta,Norte Mystery,Argentina,NM-AG-18,S,hora de la visita fuera del horario (cargó la hora de carga),1,completado mismo día,0
+synthetic,2027-03-19-nicolas-peralta.md,Nicolás Peralta,Norte Mystery,Argentina,NM-AG-22,S,fecha de la visita en domingo (concesionario cerrado),1,completado mismo día (era el sábado),0
+synthetic,2027-03-19-nicolas-peralta.md,Nicolás Peralta,Norte Mystery,Argentina,NM-AG-26,S,hora de la visita fuera del horario (cargó la hora de carga),1,completado mismo día,0
+synthetic,2027-03-19-nicolas-peralta.md,Nicolás Peralta,Norte Mystery,Argentina,NM-AG-29,S,hora de la visita fuera del horario del sábado,2,"pasó sin cambios: el horario de la plataforma estaba desactualizado, el concesionario ahora abre hasta las 17",0
+synthetic,2027-03-19-nicolas-peralta.md,Nicolás Peralta,Norte Mystery,Argentina,NM-AG-38,DC,fotos sin fecha ni hora,1,completado al día siguiente (sin señal en el campo),1
+synthetic,2027-03-19-nicolas-peralta.md,Nicolás Peralta,Norte Mystery,Argentina,NM-AG-45,S,hora de la visita fuera del horario (cargó la hora de carga),1,completado mismo día,0
+synthetic,2027-03-19-rodrigo-maldonado.md,Rodrigo Maldonado,Brújula Market,Argentina,BM-US-004,S,fotos sin fecha ni hora,2,anulado (fotos borradas del celular),-
+synthetic,2027-03-19-rodrigo-maldonado.md,Rodrigo Maldonado,Brújula Market,Argentina,BM-US-009,TD,"audio de 22 min, mínimo 30",1,completado,3
+synthetic,2027-03-19-rodrigo-maldonado.md,Rodrigo Maldonado,Brújula Market,Argentina,BM-US-013,T,falta foto de la orden de reparación,1,completado,4
+synthetic,2027-03-19-rodrigo-maldonado.md,Rodrigo Maldonado,Brújula Market,Argentina,BM-US-018,S,audio se corta a los 10 min,2,anulado (grabó con otra app y la desinstaló),-
+synthetic,2027-03-19-rodrigo-maldonado.md,Rodrigo Maldonado,Brújula Market,Argentina,BM-US-022,S,fotos sin fecha ni hora,1,completado,2
+synthetic,2027-03-19-rodrigo-maldonado.md,Rodrigo Maldonado,Brújula Market,Argentina,BM-US-027,TD,no hay audio,2,anulado (no tenía el archivo),-
+synthetic,2027-03-19-rodrigo-maldonado.md,Rodrigo Maldonado,Brújula Market,Argentina,BM-US-031,S,fotos sin fecha ni hora,2,anulado (fotos borradas del celular),-
+synthetic,2027-03-19-rodrigo-maldonado.md,Rodrigo Maldonado,Brújula Market,Argentina,BM-US-036,T,"audio de 8 min, mínimo 12",1,completado,3
+synthetic,2027-03-19-rodrigo-maldonado.md,Rodrigo Maldonado,Brújula Market,Argentina,BM-US-040,S,fecha de foto distinta de la visita,1,completado,4
+synthetic,2027-03-19-rodrigo-maldonado.md,Rodrigo Maldonado,Brújula Market,Argentina,BM-US-044,TD,audio se corta antes del cierre,2,pendiente al cierre,-
+synthetic,2027-03-19-rodrigo-maldonado.md,Rodrigo Maldonado,Brújula Market,Argentina,BM-US-049,S,fotos sin fecha ni hora,1,completado,1
+synthetic,2027-03-19-rodrigo-maldonado.md,Rodrigo Maldonado,Brújula Market,Argentina,BM-US-053,S,fotos sin fecha ni hora,2,anulado (fotos borradas del celular),-
+synthetic,2027-03-19-rodrigo-maldonado.md,Rodrigo Maldonado,Brújula Market,Argentina,BM-US-058,T,falta foto de la orden de reparación,2,anulado (el shopper tiró el papel),-
+synthetic,2027-03-19-rodrigo-maldonado.md,Rodrigo Maldonado,Brújula Market,Argentina,BM-US-062,TD,"audio de 19 min, mínimo 30",1,completado,4
+synthetic,2027-03-19-rodrigo-maldonado.md,Rodrigo Maldonado,Brújula Market,Argentina,BM-US-066,S,faltan 2 fotos del salón,1,completado,3
+synthetic,2027-03-19-rodrigo-maldonado.md,Rodrigo Maldonado,Brújula Market,Argentina,BM-US-072,TD,"audio de 24 min, mínimo 30",1,completado,3
+synthetic,2027-03-19-rodrigo-maldonado.md,Rodrigo Maldonado,Brújula Market,Argentina,BM-US-073,T,falta foto de la orden de reparación,2,completado,4
+synthetic,2027-03-19-rodrigo-maldonado.md,Rodrigo Maldonado,Brújula Market,Argentina,BM-US-074,S,fotos sin fecha ni hora,2,anulado (fotos borradas del celular),-
+synthetic,2027-03-19-rodrigo-maldonado.md,Rodrigo Maldonado,Brújula Market,Argentina,BM-US-078,S,fotos sin fecha ni hora,1,completado,1
+synthetic,2027-03-19-rodrigo-maldonado.md,Rodrigo Maldonado,Brújula Market,Argentina,BM-US-083,TD,no hay audio,2,anulado (no tenía el archivo),-
+synthetic,2027-03-19-rodrigo-maldonado.md,Rodrigo Maldonado,Brújula Market,Argentina,BM-US-097,S,fotos sin fecha ni hora,2,anulado (fotos borradas del celular),-
+synthetic,2027-03-19-rodrigo-maldonado.md,Rodrigo Maldonado,Brújula Market,Argentina,BM-US-104,TD,audio se corta antes del cierre,2,pendiente al cierre,-
+synthetic,2027-03-19-rodrigo-maldonado.md,Rodrigo Maldonado,Brújula Market,Argentina,BM-US-112,S,fotos sin fecha ni hora,1,completado,2
+synthetic,2027-03-19-rodrigo-maldonado.md,Rodrigo Maldonado,Brújula Market,Argentina,BM-US-125,T,falta foto de la orden de reparación,2,pendiente al cierre,-
+synthetic,2027-03-19-rodrigo-maldonado.md,Rodrigo Maldonado,Brújula Market,Argentina,BM-US-138,S,fotos sin fecha ni hora,2,anulado (fotos borradas del celular),-
+synthetic,2027-03-19-rodrigo-maldonado.md,Rodrigo Maldonado,Brújula Market,Argentina,BM-US-151,TD,"audio de 21 min, mínimo 30",2,pendiente al cierre,-
